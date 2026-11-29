@@ -26,21 +26,13 @@ While I don't think I can create an exhaustive credits list, I'll try and have l
 Lastly, my real life friends - They helped give opinions on how this site looks, and gave suggestions on how to improve it, some of which are prominent parts of the site.
 
 # Images
-<div class="iframe-wrapper">
-    <iframe src="/index" inert class="imgframe"></iframe>
-</div>
-<br />
-<br />
-<br />
-<div class="iframe-wrapper">
-    <iframe src="/Projects" inert class="imgframe"> </iframe>
-</div>
-<br />
-<br />
-<br />
-<div class="iframe-wrapper">
-    <iframe src="/Links" inert class="imgframe"> </iframe>
-</div>
+<iframe src="/index" inert> </iframe>
+<br>
+
+<iframe src="/Projects" inert> </iframe>
+<br>
+
+<iframe src="/Links" inert> </iframe>
 
 # History
 While I don't typically actually have a version scheme for this site, there are some major changes and refactors that have happened over time. Unlike version sections, this section will be ordered from earliest to most recent, instead of most recent to earliest.

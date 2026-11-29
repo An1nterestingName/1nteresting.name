@@ -179,6 +179,18 @@ img {
   margin: 0;
 }
 
+iframe {
+  box-shadow: // Custom box shadow function because everything has to be doubled.
+    8px 8px 16px var(--neu-dark),
+    -8px -8px 16px var(--neu-light);
+  border: 4px solid var(--neu-background);
+  border-radius: calc($br-regular * 2);
+  width: calc(100% - 16px); // Set this to be 100% - border thickness * 2 if it changes.
+  height: 800px;
+  zoom: 0.5;
+  margin-bottom: 40px;
+}
+
 // Despite the name, thia is the OUTER part of the graph element.
 .graph {
   @include neu-popout(4px);

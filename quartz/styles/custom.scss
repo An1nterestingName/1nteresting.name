@@ -49,32 +49,32 @@ $br-strong-outer: 30px;
 }
 
 .pill-container {
-    @include neu-popout(4px);
-    padding: 8px;
-    border-radius: $br-strong-outer;
-    width: fit-content;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
+  @include neu-popout(4px);
+  padding: 8px;
+  border-radius: $br-strong-outer;
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .pill-item {
-    @include neu-popin(4px);
-    padding: 4px 8px 2px;
-    border-radius: $br-strong;
-    background-color: var(--neu-background);
-    transition: all 0.1s ease;
-    border: 2px solid transparent;
+  @include neu-popin(4px);
+  padding: 4px 8px 2px;
+  border-radius: $br-strong;
+  background-color: var(--neu-background);
+  transition: all 0.1s ease;
+  border: 2px solid transparent;
 }
 
 .pill-item:hover {
-    @include neu-popout(4px);
-    border: 2px solid var(--secondary);
+  @include neu-popout(4px);
+  border: 2px solid var(--secondary);
 }
 
 .pill-item:active {
-    scale: 0.9;
+  scale: 0.9;
 }
 
 // --- Individual Elements ---
@@ -107,14 +107,14 @@ $br-strong-outer: 30px;
 }
 
 .page-title-container {
-    @include neu-popin(4px);
-    border-radius: $br-regular;
-    margin: 8px;
-    padding: 5px 10px;
+  @include neu-popin(4px);
+  border-radius: $br-regular;
+  margin: 8px;
+  padding: 5px 10px;
 }
 
 .page-title-container:empty {
-    display: none
+  display: none;
 }
 
 .article-title {
@@ -122,24 +122,47 @@ $br-strong-outer: 30px;
 }
 
 .content-meta {
-    margin-bottom: 0;
+  margin-bottom: 0;
+}
+
+.flex-component {
+  @include neu-popout(4px);
+  padding: 4px 8px;
+  border-radius: $br-strong-outer;
 }
 
 .search-button {
-  @include neu-popout(4px);
+  @include neu-popin(4px);
   border-radius: $br-strong;
-  border: transparent;
+  border: 2px solid transparent;
+}
+
+.search-button:hover {
+  @include neu-popout(4px);
+  border: 2px solid var(--secondary);
 }
 
 .darkmode,
 .readermode {
-  @include neu-popout(4px);
+  @include neu-popin(4px);
   border-radius: $br-strong;
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   text-align: center;
   padding-right: 20px;
   margin-top: 4px;
+  border: 2px solid transparent;
+}
+
+.darkmode:hover,
+.readermode:hover {
+  @include neu-popout(4px);
+  border: 2px solid var(--secondary);
+}
+
+.darkmode:active,
+.readermode:active {
+  scale: 0.9;
 }
 
 // Despite the name, thia is the OUTER part of the graph element.
@@ -181,17 +204,17 @@ $br-strong-outer: 30px;
 }
 
 footer {
-    @include neu-popout(4px);
-    border-radius: $br-strong-outer $br-strong-outer 0 0;
-    padding: 25px 10px 10px 10px;
-    margin: 2rem auto 0 auto;
-    min-width: calc(100% - 20px);
-    max-width: calc(100% - 20px);
-    opacity: 1;
-    ul {
-        gap: 10px;
-        padding: 7px 0 0 4px;
-    }
+  @include neu-popout(4px);
+  border-radius: $br-strong-outer $br-strong-outer 0 0;
+  padding: 25px 10px 10px 10px;
+  margin: 2rem auto 0 auto;
+  min-width: calc(100% - 20px);
+  max-width: calc(100% - 20px);
+  opacity: 1;
+  ul {
+    gap: 10px;
+    padding: 7px 0 0 4px;
+  }
 }
 
 // --- Page-specific Elements ---

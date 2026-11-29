@@ -37,7 +37,7 @@ export default ((opts?: FooterOptions) => {
         <ul>
           {Object.entries(links).map(([text, link]) => (
             <li>
-              <a href={link}>{text}</a>
+              <a class="pill-item" href={link}>{text}</a>
             </li>
           ))}
         </ul>

@@ -59,6 +59,10 @@ $br-strong-outer: 30px;
   gap: 10px;
 }
 
+.pill-container.top {
+    margin-top: 20px;
+}
+
 .pill-item {
   @include neu-popin(4px);
   padding: 4px 8px 2px;

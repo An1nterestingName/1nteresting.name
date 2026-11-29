@@ -134,12 +134,17 @@ $br-strong-outer: 30px;
 .search-button {
   @include neu-popin(4px);
   border-radius: $br-strong;
+  transition: all 0.1s ease;
   border: 2px solid transparent;
 }
 
 .search-button:hover {
   @include neu-popout(4px);
   border: 2px solid var(--secondary);
+}
+
+.search-button:active {
+    scale: 0.9;
 }
 
 .darkmode,
@@ -151,6 +156,7 @@ $br-strong-outer: 30px;
   text-align: center;
   padding-right: 20px;
   margin-top: 4px;
+  transition: all 0.1s ease;
   border: 2px solid transparent;
 }
 

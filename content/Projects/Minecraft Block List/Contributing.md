@@ -4,7 +4,7 @@ date: 2026-07-06
 comments: false
 ---
 <div class="pill-container">
-    <div class="mc-button"><a href="/Projects/Minecraft-Block-List">Back</a></div>
+    <div class="mc-button"><a href="/Projects/Minecraft-Block-List/index">Back</a></div>
 </div>
 
 If you want to contribute, you can add additional versions by setting the value in `src/data/versions.csv` from that version from `FALSE` to `TRUE`.

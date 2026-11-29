@@ -45,6 +45,6 @@ Anyway, I've said everything I want to about this project, and I urge you to che
 
 <div class="pill-container">
     <a class="pill-item" href="https://blocks.1nteresting.name">Try it out</a>
-    <a class="pill-item" href="/Projects/Minecraft-Block-List">Project Page</a>
+    <a class="pill-item" href="/Projects/Minecraft-Block-List/index">Project Page</a>
     <a class="pill-item" href="https://to.1nteresting.name/blocks/repo">GitHub Repository</a>
 </div>

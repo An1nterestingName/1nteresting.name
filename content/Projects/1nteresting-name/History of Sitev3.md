@@ -2,7 +2,7 @@
 comments: false
 ---
 <div class="pill-container top">
-    <a class="pill-item" href="/Projects/1nteresting-name">Back</a>
+    <a class="pill-item" href="/Projects/1nteresting-name/index">Back</a>
 </div>
 
 Sitev3 is the successor to [Sitev2](/Projects/1nteresting-name/History-of-Sitev1-and-Sitev2), and uses [Quartz](https://quartz.jzhao.xyz) 5 instead of Quartz 4.

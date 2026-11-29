@@ -2,9 +2,8 @@
 comments: false
 date: 2026-11-29
 ---
-
 <div class="pill-container top">
-    <a class="pill-item" href="/Projects/1nteresting-name">Back</a>
+    <a class="pill-item" href="/Projects/1nteresting-name/index">Back</a>
 </div>
 
 This can be ran locally, whether for development purposes or if the website ever shuts down.

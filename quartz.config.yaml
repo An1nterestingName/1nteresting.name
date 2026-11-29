@@ -182,11 +182,6 @@ plugins:
       group: toolbar
       groupOptions:
         grow: true
-  - source: "@quartz-community/backlinks"
-    enabled: true
-    layout:
-      position: right
-      priority: 50
   - source: "@quartz-community/tag-list"
     enabled: false
     layout:

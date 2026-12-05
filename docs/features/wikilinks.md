@@ -8,6 +8,8 @@ Quartz supports Wikilinks by default and these links are resolved by Quartz's bu
 
 Parsing wikilinks is part of [[Obsidian compatibility]] ([[ObsidianFlavoredMarkdown]]). How links are resolved (`markdownLinkResolution`, pretty link text, broken-link styling, …) is configured under `configuration.links` (see [[CrawlLinks]]).
 
+A link names a note by its file name (`[[My Note]]`) or a path (`[[folder/My Note]]`). When several notes match, the link goes, as in Obsidian, to the note whose path is exactly the link (`[[note]]` → `note.md` at the root), else to one under the linking note's folder, else to the one with the shortest path; see `markdownLinkResolution` in [[CrawlLinks]].
+
 Wikilink matching is case-insensitive to mirror Obsidian: `[[My Note]]`, `[[my note]]`, and `[[MY NOTE]]` all resolve to the same file. The generated URL is lowercased (e.g. `my-note`).
 
 Links behave as in Obsidian in a few more ways:
@@ -41,7 +43,7 @@ Heading ids are slugs of the heading text, the same ones GitHub uses: `## My Hea
 
 ### Styling individual images
 
-The text between `|`s that isn't a size becomes the image's alt text: `![[diagram.png|invert center|300]]` gives `<img alt="invert center" width="300">` (likewise `![invert center](diagram.png)`). SVG files are embedded as `<object>` and get it as `aria-label`. You can use words in the alt text as flags for styles in `quartz/styles/custom.scss`, for example to invert diagrams in dark mode and to center images:
+The text between `|`s that isn't a size becomes the image's alt text: `![[diagram.png|invert center|300]]` gives `<img alt="invert center" width="300">` (likewise `![invert center](diagram.png)`). SVG files are embedded as `<img>` too, as in Obsidian. You can use words in the alt text as flags for styles in `quartz/styles/custom.scss`, for example to invert diagrams in dark mode and to center images:
 
 ```scss title="quartz/styles/custom.scss"
 // ![[diagram.png|invert]]: invert colors in dark mode (hue-rotate keeps hues roughly the same)

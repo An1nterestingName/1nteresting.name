@@ -201,6 +201,18 @@ iframe {
   margin-bottom: 40px;
 }
 
+a {
+  transition: 0.1s ease;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  padding: 0 1px;
+}
+
+a:hover {
+  @include btn-hover();
+  box-shadow: none;
+}
+
 // Despite the name, thia is the OUTER part of the graph element.
 .graph {
   @include neu-popout(4px);

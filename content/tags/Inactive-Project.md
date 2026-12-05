@@ -7,5 +7,5 @@ comments: false
 > That means that there will be no more updates to these projects unless they are marked as Active again.
 
 <div class="pill-container">
-    <a class="pill-item" href="/Projects">Back to All Projects</a>
+    <a class="pill-item" href="/Projects/index">Back to All Projects</a>
 </div>

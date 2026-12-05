@@ -37,7 +37,7 @@ Anyway, I can edit the list of supported versions, and the list of blocks, using
 This allows for much easier editing in future, without having to make changes to the code.
 
 # The first custom Project page
-Another notable thing about this Project is that it is the first one with its own [custom Project page](Projects/Minecraft-Block-List). This uses the styling from the site itself in its page. Also, it has some sub-pages, with information on how you (yes you) can contribute to the project, and also how you (once again yes you) can run it completely locally without relying on my hosting to continue to work.
+Another notable thing about this Project is that it is the first one with its own [custom Project page](Projects/Minecraft-Block-List/index). This uses the styling from the site itself in its page. Also, it has some sub-pages, with information on how you (yes you) can contribute to the project, and also how you (once again yes you) can run it completely locally without relying on my hosting to continue to work.
 
 Anyway, I've said everything I want to about this project, and I urge you to check it out if you think it will be useful (or even contribute if you want). I'll leave you with some links to the project, its Project page, and its GitHub repository.
 

@@ -38,6 +38,22 @@ $br-strong-outer: 30px;
     calc(0px - $offset) calc(0px - $offset) $neu-blur var(--neu-light) inset;
 }
 
+@mixin btn() {
+  @include neu-popin(4px);
+  background-color: var(--neu-background);
+  transition: 0.1s ease;
+  border: 2px solid transparent;
+}
+
+@mixin btn-hover() {
+  @include neu-popout(4px);
+  border: 2px solid var(--secondary);
+}
+
+@mixin btn-active() {
+  scale: 0.9;
+}
+
 // --- Generic Elements ---
 .flex-row {
   display: flex;
@@ -60,25 +76,21 @@ $br-strong-outer: 30px;
 }
 
 .pill-container.top {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 .pill-item {
-  @include neu-popin(4px);
+  @include btn();
   padding: 4px 8px 2px;
   border-radius: $br-strong;
-  background-color: var(--neu-background);
-  transition: all 0.1s ease;
-  border: 2px solid transparent;
 }
 
 .pill-item:hover {
-  @include neu-popout(4px);
-  border: 2px solid var(--secondary);
+  @include btn-hover();
 }
 
 .pill-item:active {
-  scale: 0.9;
+  @include btn-active();
 }
 
 // --- Individual Elements ---
@@ -136,43 +148,37 @@ $br-strong-outer: 30px;
 }
 
 .search-button {
-  @include neu-popin(4px);
+  @include btn();
   border-radius: $br-strong;
-  transition: all 0.1s ease;
-  border: 2px solid transparent;
 }
 
 .search-button:hover {
-  @include neu-popout(4px);
-  border: 2px solid var(--secondary);
+  @include btn-hover();
 }
 
 .search-button:active {
-  scale: 0.9;
+  @include btn-active();
 }
 
 .darkmode,
 .readermode {
-  @include neu-popin(4px);
+  @include btn();
   border-radius: $br-strong;
   width: 34px;
   height: 34px;
   text-align: center;
   padding-right: 20px;
   margin-top: 4px;
-  transition: all 0.1s ease;
-  border: 2px solid transparent;
 }
 
 .darkmode:hover,
 .readermode:hover {
-  @include neu-popout(4px);
-  border: 2px solid var(--secondary);
+  @include btn-hover();
 }
 
 .darkmode:active,
 .readermode:active {
-  scale: 0.9;
+  @include btn-active();
 }
 
 img {
@@ -258,4 +264,51 @@ footer {
 .home-subtitle {
   margin-top: 0.5rem;
   font-size: 20px;
+}
+
+// /Links
+.links-grid {
+  @include neu-popout(4px);
+  padding: 8px;
+  border-radius: $br-regular-outer;
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.platform-container {
+  @include btn();
+  text-align: center;
+  color: var(--darkgray);
+  border-radius: $br-regular;
+  padding: 8px;
+  font-size: 14;
+  font-weight: normal;
+}
+
+.platform-container:hover {
+  @include btn-hover();
+  color: var(--darkgray);
+  scale: 1.2;
+}
+
+.platform-container:hover.disabled {
+  @include btn();
+  scale: 1;
+}
+
+.platform-container:active {
+  @include btn-active();
+}
+
+.platform-title {
+  color: var(--secondary);
+  font-weight: bold;
+  font-size: 24;
+}
+
+.username {
+  font-size: 10;
+  margin-top: 3px;
+  margin-bottom: 3px;
 }

@@ -1,7 +1,7 @@
 ---
 comments: false
 ---
-Below, you can find various important links. Most people would have this be their entire website, but this is just a footnote here.
+Below are links to various platforms you can find me on.
 
 <div class="links-grid">
     <a class="platform-container" href="https://to.1nteresting.name/yt" target="_blank">
@@ -49,9 +49,8 @@ Below, you can find various important links. Most people would have this be thei
         <div class="username">name@1nteresting.name</div>
         You can contact me over email. Clicking here will open your default email client after a few seconds.
     </a>
-    <a class="platform-container" inert>
+    <a class="platform-container disabled">
         <div class="platform-title">Discord</div>
-        <div class="username">N/A</div>
-        I do not currently have a public Discord server. Please contact me via email instead.
+        I do not currently have a public Discord server and have no intent on sending DMs to random people. If you wish to contact me, please send me an email.
     </a>
 </div>

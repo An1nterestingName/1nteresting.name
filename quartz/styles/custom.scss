@@ -239,6 +239,12 @@ iframe {
   }
 }
 
+// Remove shadow at bottom of TOC
+ul.overflow.gradient-active {
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+
 footer {
   @include neu-popout(4px);
   border-radius: $br-strong-outer $br-strong-outer 0 0;

@@ -200,6 +200,22 @@ $br-strong-outer: 30px;
   padding: 6px 0 6px 10px;
 }
 
+.explorer {
+  @include neu-popout(4px);
+  border-radius: $br-regular-outer;
+  padding: 10px;
+}
+
+.explorer-toggle {
+  justify-content: center;
+}
+
+.explorer-content {
+  @include neu-popin(4px);
+  border-radius: $br-regular;
+  padding: 4px 8px 0px;
+}
+
 img {
   @include neu-popout(4px);
   border: 4px solid var(--neu-background);

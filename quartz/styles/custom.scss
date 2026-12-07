@@ -187,6 +187,19 @@ $br-strong-outer: 30px;
   @include btn-active();
 }
 
+.section-ul {
+  @include neu-popout(4px);
+  border-radius: $br-regular-outer;
+  padding: 8px 8px 2px 8px;
+}
+
+.section-li {
+  @include neu-popin(4px);
+  border-radius: $br-regular;
+  margin-bottom: 6px;
+  padding: 6px 0 6px 10px;
+}
+
 img {
   @include neu-popout(4px);
   border: 4px solid var(--neu-background);

@@ -99,6 +99,12 @@ $br-strong-outer: 30px;
   @include neu-popout(4px);
   border-radius: $br-strong;
   text-align: center;
+
+  a {
+    display: block;
+    width: auto;
+    border-radius: $br-strong;
+  }
 }
 
 .page-header {

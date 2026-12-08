@@ -1,58 +1,5 @@
 @use "./variables.scss" as *;
-
-// --- Globals ---
-// Dark mode
-[saved-theme="dark"] body {
-  --neu-background: #1e1e2e;
-
-  --neu-dark: #12121c;
-  --neu-light: #2a2a40;
-}
-
-// Light mode
-[saved-theme="light"] body {
-  --neu-background: #eff1f5;
-
-  --neu-dark: #b8babd;
-  --neu-light: #ffffff;
-}
-
-$neu-blur: 8px; // Global blur value for neumorphic elements
-
-$br-regular: 10px;
-$br-regular-outer: 15px;
-$br-strong: 100px;
-$br-strong-outer: 30px;
-
-// "pop-out" effect for neumorphic elements
-@mixin neu-popout($offset) {
-  box-shadow:
-    $offset $offset $neu-blur var(--neu-dark),
-    calc(0px - $offset) calc(0px - $offset) $neu-blur var(--neu-light);
-}
-
-// "pop-in" effect for neumorphic elements
-@mixin neu-popin($offset) {
-  box-shadow:
-    $offset $offset $neu-blur var(--neu-dark) inset,
-    calc(0px - $offset) calc(0px - $offset) $neu-blur var(--neu-light) inset;
-}
-
-@mixin btn() {
-  @include neu-popin(4px);
-  background-color: var(--neu-background);
-  transition: 0.1s ease;
-  border: 2px solid transparent;
-}
-
-@mixin btn-hover() {
-  @include neu-popout(4px);
-  border: 2px solid var(--secondary);
-}
-
-@mixin btn-active() {
-  scale: 0.9;
-}
+@use "./minecraft.scss";
 
 // --- Generic Elements ---
 .flex-row {

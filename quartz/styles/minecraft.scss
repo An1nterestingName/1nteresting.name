@@ -1,0 +1,185 @@
+@use "variables.scss" as *;
+
+@font-face {
+  font-family: Seven;
+  src: url(https://assets.1nteresting.name/s/f/seven.woff2);
+}
+@font-face {
+  font-family: Ten;
+  src: url(https://assets.1nteresting.name/s/f/ten.woff2);
+}
+
+$seven: Seven, Inter, Arial, sans-serif;
+$ten: Ten, Inter, Arial, sans-serif;
+
+@mixin mc-container($padding) {
+  background:
+    linear-gradient(to top, #444 2px, transparent 0),
+    linear-gradient(to bottom, #444 2px, transparent 0),
+    linear-gradient(to left, #444 2px, transparent 0),
+    linear-gradient(to right, #444 2px, transparent 0);
+  background-color: #232324;
+  border: 2px black solid;
+  border-radius: 0px;
+  margin: 10px;
+  box-shadow: none;
+  @if $padding {
+    padding: 5px;
+  }
+}
+
+@mixin mc-button() {
+  color: white;
+  background:
+    conic-gradient(from 180deg at 2px calc(100% - 2px), #7c7c7d 90deg, transparent 0),
+    conic-gradient(from 0 at calc(100% - 2px) 2px, #7c7c7d 90deg, transparent 0),
+    linear-gradient(to top, #5a5b5c 2px, transparent 0),
+    linear-gradient(to bottom, #6d6d6e 2px, transparent 0),
+    linear-gradient(to left, #5a5b5c 2px, transparent 0),
+    linear-gradient(to right, #6d6d6e 2px, transparent 0);
+  background-color: #48494a;
+  border: none !important;
+  border-bottom: 5px solid #313233 !important;
+  box-shadow: 0 0 0 2px black;
+  text-align: center;
+  transition:
+    border-bottom 0s,
+    opacity 0.2s,
+    box-shadow 0.1s,
+    border-radius 0.1s;
+}
+
+@mixin mc-button-hover() {
+  box-shadow: 0 0 0 2px var(--secondary);
+  border-radius: 1px;
+}
+
+@mixin mc-button-active() {
+  scale: 1;
+  border-bottom: 0px !important;
+}
+
+.minecraft {
+  --secondary: #cba6f7; // Even in light mode, use dark mode highlight colour
+  --tertiary: var(--secondary);
+  --darkgray: white;
+  --dark: white;
+
+  @include neu-popout(4px);
+  border-radius: $br-regular;
+  border: 2px var(--neu-background) solid;
+
+  background-image: url(https://assets.1nteresting.name/s/i/bg/blocks.png);
+  background-repeat: repeat;
+
+  margin-top: 20px;
+
+  p {
+    @include mc-container(true);
+    font-family: $seven;
+  }
+
+  a {
+    font-family: $seven;
+  }
+
+  h1 {
+    @include mc-container(true);
+    font-family: $ten;
+  }
+
+  h2 {
+    @include mc-container(true);
+    font-family: $ten;
+  }
+
+  code {
+    background: transparent;
+  }
+
+  pre {
+    @include mc-container(false);
+  }
+
+  .callout {
+    @include mc-container(false);
+    font-family: $ten;
+    .callout-title {
+      padding-bottom: 0px;
+    }
+
+    p {
+      margin: 0px 0px 10px;
+      border: none;
+      background: none;
+    }
+  }
+
+  .pill-container {
+    @include mc-container(false);
+  }
+
+  .pill-item {
+    @include mc-button();
+    display: block;
+    padding: 0px;
+    padding-top: 8px;
+    border-radius: 0px;
+    line-height: initial;
+    height: 28px;
+    width: 180px;
+  }
+
+  .pill-item:hover {
+    @include mc-button-hover();
+  }
+
+  .pill-item:active {
+    @include mc-button-active();
+    margin-top: 5px !important;
+  }
+
+  .clipboard-button {
+    @include mc-button();
+    border-radius: 0px;
+    padding: 0.4rem 0.5rem 0.5rem;
+
+    svg {
+      fill: white;
+      filter: contrast(0.5);
+    }
+  }
+
+  .clipboard-button:hover {
+    @include mc-button-hover();
+  }
+
+  .clipboard-button:active {
+    @include mc-button-active();
+    margin-top: calc(0.3rem + 5px) !important;
+  }
+
+  h1 .internal,
+  h2 .internal {
+    @include mc-button();
+    border-radius: 0px;
+    padding: 3px calc(0.1rem + 3px);
+    border-bottom: 0px !important;
+  }
+
+  h1 .internal svg {
+    scale: 0.8;
+  }
+
+  h2 .internal {
+    padding-bottom: 1px;
+    svg {
+      scale: 0.7;
+    }
+  }
+
+  h1 .internal:hover,
+  h2 .internal:hover {
+    @include mc-button-hover();
+  }
+}

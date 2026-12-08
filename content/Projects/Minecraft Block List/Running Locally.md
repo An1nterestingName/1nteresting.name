@@ -1,10 +1,10 @@
 ---
-cssclass: blocklist
+cssclass: minecraft
 date: 2026-07-06
 comments: false
 ---
 <div class="pill-container">
-    <div class="mc-button"><a href="/Projects/Minecraft-Block-List/index">Back</a></div>
+    <a class="pill-item" href="/Projects/Minecraft-Block-List/index">Back</a>
 </div>
 
 This can be ran locally, whether for development purposes or if the website ever shuts down.

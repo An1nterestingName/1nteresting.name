@@ -42,6 +42,14 @@
 
 // --- Individual Elements ---
 
+* {
+  transition:
+    background-color 0.4s,
+    box-shadow 0.4s,
+    color 0.4s,
+    border-color 0.4s;
+}
+
 .page-title {
   @include neu-popout(4px);
   border-radius: $br-strong;
@@ -184,7 +192,6 @@ iframe {
 }
 
 a {
-  transition: 0.1s ease;
   border: 2px solid transparent;
   border-radius: 5px;
   padding: 0 1px;

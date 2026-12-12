@@ -92,14 +92,14 @@
 .breadcrumb-container {
   @include neu-popin(2px);
   border-radius: $br-strong;
-  margin: 8px;
-  padding: 10px;
+  margin: 6px 4px 8px 4px;
+  padding: 4px;
 }
 
 .page-title-container {
   @include neu-popin(2px);
   border-radius: $br-regular;
-  margin: 8px;
+  margin: 4px 4px 6px;
   padding: 5px 10px;
 }
 

@@ -298,6 +298,37 @@ a:hover {
   border: 2px solid var(--secondary);
 }
 
+.footnotes {
+  @include neu-popout(2px);
+  border: none;
+  border-radius: $br-regular-outer;
+  padding: 10px 2px 2px;
+
+  h2 {
+    margin: 0px;
+    text-align: center;
+
+    a {
+      opacity: 1;
+    }
+  }
+
+  hr {
+    display: none;
+  }
+
+  ol {
+    margin-bottom: 0px;
+  }
+
+  li {
+    @include neu-popin(2px);
+    border-radius: $br-regular;
+    padding: 2px;
+    margin: 8px 8px 8px -12px;
+  }
+}
+
 // Despite the name, thia is the OUTER part of the graph element.
 .graph {
   @include neu-popout(2px);

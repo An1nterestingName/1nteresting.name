@@ -7,6 +7,12 @@
       "commit": "local",
       "installedAt": "2026-11-23T20:37:39.398Z"
     },
+    "breadcrumbs": {
+      "source": "./custom-plugins/breadcrumbs/",
+      "resolved": "/mnt/Shared/sitev3/custom-plugins/breadcrumbs",
+      "commit": "local",
+      "installedAt": "2026-12-12T15:09:29.585Z"
+    },
     "content-meta": {
       "source": "./custom-plugins/content-meta/",
       "resolved": "/mnt/Shared/sitev3/custom-plugins/content-meta",

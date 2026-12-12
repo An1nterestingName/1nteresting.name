@@ -205,12 +205,6 @@ plugins:
       priority: 35
       group: toolbar
       display: desktop-only
-  - source: "@quartz-community/breadcrumbs"
-    enabled: true
-    layout:
-      position: beforeBody
-      priority: 5
-      condition: not-index
   - source: "@quartz-community/comments"
     enabled: false
     options:
@@ -268,6 +262,17 @@ plugins:
     layout:
       position: beforeBody
       priority: 10
+  - source: ./custom-plugins/breadcrumbs/
+    enabled: true
+    options:
+      spacerSymbol: ❯
+      rootName: Home
+      resolveFrontmatterTitle: true
+      showCurrentPage: true
+    order: 50
+    layout:
+      position: beforeBody
+      priority: 5
 layout:
   groups:
     toolbar:

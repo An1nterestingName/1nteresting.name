@@ -133,11 +133,6 @@ plugins:
     enabled: true
   - source: "@quartz-community/tag-page"
     enabled: true
-  - source: "@quartz-community/explorer"
-    enabled: true
-    layout:
-      position: left
-      priority: 50
   - source: "@quartz-community/graph"
     enabled: true
     options:
@@ -278,6 +273,16 @@ plugins:
       showSubfolders: true
       prefixFolders: false
     order: 50
+  - source: ./custom-plugins/sidebar-menu/
+    enabled: true
+    options:
+      folderDefaultState: collapsed
+      folderClickBehavior: link
+      useSavedState: true
+    order: 50
+    layout:
+      position: left
+      priority: 50
 layout:
   groups:
     toolbar:

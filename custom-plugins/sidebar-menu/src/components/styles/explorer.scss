@@ -1,0 +1,271 @@
+@media all and (max-width: 800px) {
+  .page > #quartz-body > :not(.sidebar.left:has(.explorer)) {
+    transition: transform 300ms ease-in-out;
+  }
+  .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
+    transform: translateX(100dvw);
+    transition: transform 300ms ease-in-out;
+  }
+  .page > #quartz-body .sidebar.left:has(.explorer) {
+    box-sizing: border-box;
+    position: sticky;
+    background-color: var(--light);
+    padding: 1rem 0 1rem 0;
+    margin: 0;
+  }
+  .page > #quartz-body .hide-until-loaded ~ .explorer-content {
+    display: none;
+  }
+}
+
+.explorer {
+  display: flex;
+  flex-direction: column;
+  overflow-y: hidden;
+  min-height: 1.2rem;
+  flex: 0 1 auto;
+}
+.explorer.collapsed {
+  flex: 0 1 1.2rem;
+}
+@media not all and (max-width: 800px) {
+  // in a one-screen sidebar the explorer gives up its height before the components below it
+  // (recent notes and the like), and scrolls instead: they stay readable, as before Quartz 5.1
+  .explorer {
+    flex-shrink: 1000;
+  }
+  // size the collapsed explorer to its title instead of a fixed 1.2rem, so
+  // themes with a larger heading font-size / line-height don't clip it
+  .explorer.collapsed {
+    flex: 0 0 auto;
+  }
+  .explorer.collapsed > .explorer-content {
+    height: 0;
+    margin-top: 0;
+    visibility: hidden;
+  }
+}
+.explorer.collapsed .fold {
+  transform: rotateZ(-90deg);
+}
+.explorer .fold {
+  margin-left: 0.5rem;
+  transition: transform 0.3s ease;
+  opacity: 0.8;
+}
+@media all and (max-width: 800px) {
+  .explorer {
+    order: -1;
+    height: initial;
+    overflow: hidden;
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+}
+.explorer button.mobile-explorer {
+  display: none;
+}
+.explorer button.desktop-explorer {
+  display: flex;
+}
+@media all and (max-width: 800px) {
+  .explorer button.mobile-explorer {
+    display: flex;
+  }
+  .explorer button.desktop-explorer {
+    display: none;
+  }
+}
+.explorer svg {
+  pointer-events: all;
+  transition: transform 0.35s ease;
+}
+.explorer svg > polyline {
+  pointer-events: none;
+}
+
+button.mobile-explorer,
+button.desktop-explorer {
+  background-color: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+  color: var(--dark);
+  display: flex;
+  align-items: center;
+}
+button.mobile-explorer h2,
+button.desktop-explorer h2 {
+  font-size: 1rem;
+  display: inline-block;
+  margin: 0;
+}
+
+.explorer-content {
+  list-style: none;
+  overflow: hidden;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+}
+.explorer-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.explorer-content ul.explorer-ul {
+  overscroll-behavior: contain;
+}
+.explorer-content ul li > a {
+  color: var(--dark);
+  opacity: 0.75;
+  pointer-events: all;
+}
+.explorer-content ul li > a.active {
+  opacity: 1;
+  color: var(--tertiary);
+}
+.explorer-content .folder-outer {
+  visibility: collapse;
+  display: grid;
+  grid-template-rows: 0fr;
+  transition-property: grid-template-rows, visibility;
+  transition-duration: 0.3s;
+  transition-timing-function: ease-in-out;
+}
+.explorer-content .folder-outer.open {
+  visibility: visible;
+  grid-template-rows: 1fr;
+}
+.explorer-content .folder-outer > ul {
+  overflow: hidden;
+  margin-left: 6px;
+  padding-left: 0.8rem;
+  border-left: 1px solid var(--lightgray);
+}
+
+/* Quartz's folder colour and type are on the row, and the title inherits them: an
+   Obsidian theme styles the row (`.nav-folder-title`), and a colour set on the title
+   itself would win over the theme's whatever the cascade layer. */
+.folder-container {
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  user-select: none;
+  color: var(--secondary);
+  font-family: var(--headerFont);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.folder-container:hover {
+  color: var(--tertiary);
+}
+.folder-container div > a {
+  color: inherit;
+  font: inherit;
+  line-height: 1.5rem;
+  display: inline-block;
+}
+.folder-container div > button {
+  color: inherit;
+  font: inherit;
+  background-color: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  padding-left: 0;
+  padding-right: 0;
+  display: flex;
+  align-items: center;
+}
+.folder-container div > button span {
+  color: inherit;
+  font: inherit;
+  line-height: 1.5rem;
+  display: inline-block;
+  margin: 0;
+  pointer-events: none;
+}
+
+.tree-item-spacer {
+  display: none !important;
+}
+
+.folder-icon {
+  margin-right: 5px;
+  color: var(--secondary);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  backface-visibility: visible;
+  flex-shrink: 0;
+}
+.folder-icon > svg {
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+li:has(> .folder-outer:not(.open)) > .folder-container > .folder-icon > svg {
+  transform: rotate(-90deg);
+}
+.folder-icon:hover {
+  color: var(--tertiary);
+}
+
+@media all and (max-width: 800px) {
+  .explorer.collapsed {
+    flex: 0 0 34px;
+  }
+  .explorer.collapsed > .explorer-content {
+    transform: translateX(-100vw);
+    visibility: hidden;
+  }
+  .explorer:not(.collapsed) {
+    flex: 0 0 34px;
+  }
+  .explorer:not(.collapsed) > .explorer-content {
+    transform: translateX(0);
+    visibility: visible;
+  }
+  .explorer .explorer-content {
+    box-sizing: border-box;
+    z-index: 100;
+    // Fixed, so the screen-wide panel starts at the screen's edge. Absolute, it started at the
+    // sidebar's (16px in) and, though slid out of view, widened the page's layout viewport on
+    // phones by that much (horizontal scroll on every page with the explorer).
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin-top: 0;
+    background-color: var(--light);
+    max-width: 100vw;
+    width: 100vw;
+    transform: translateX(-100vw);
+    transition:
+      transform 200ms ease,
+      visibility 200ms ease;
+    overflow: hidden;
+    // the inset it used to get from the sidebar's offset
+    padding: 4rem 1rem 2rem 1rem;
+    height: 100dvh;
+    max-height: 100dvh;
+    visibility: hidden;
+  }
+  .explorer .mobile-explorer {
+    margin: 0;
+    padding: 5px;
+    z-index: 101;
+  }
+  .explorer .mobile-explorer.hide-until-loaded {
+    display: none;
+  }
+  .explorer .mobile-explorer .lucide-menu {
+    stroke: var(--darkgray);
+  }
+}
+
+@media all and (max-width: 800px) {
+  .mobile-no-scroll .explorer-content > .explorer-ul {
+    overscroll-behavior: contain;
+  }
+}

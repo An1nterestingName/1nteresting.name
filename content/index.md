@@ -4,14 +4,12 @@ comments: false
 cssclass: hide-date
 ---
 
-<div style="padding-top: 200px">
-    <h1 class="flex-row home-title">
-        <div>An</div>
-        <div>1nteresting</div>
-        <div>Name</div>
-    </h1>
-    <h1 class="home-subtitle">Software Developer, Photographer, Speedrunner and Professional Procrastinator.</h1>
-</div>
+<h1 class="flex-row home-title">
+    <div>An</div>
+    <div>1nteresting</div>
+    <div>Name</div>
+</h1>
+<h1 class="home-subtitle">Software Developer, Photographer, Speedrunner and Professional Procrastinator.</h1>
 
 Welcome to my website!
 

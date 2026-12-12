@@ -395,12 +395,61 @@ footer {
 // -- Mobile-specific patches --
 
 @media all and ($mobile) {
-  .page-title a {
-    font-size: 24px;
-    padding: 3px 12px;
+  .page > div {
+    padding: 0px;
+  }
+
+  .left.sidebar {
+    @include neu-popout(2px);
+    border-radius: $br-strong-outer;
+    padding: 0;
+    margin: 1rem;
+    padding: 4px 0 4px 8px;
+    top: 1rem;
+  }
+
+  .flex-component {
+    box-shadow: none;
+    padding: 0px;
+  }
+
+  .explorer {
+    @include btn();
+    border-radius: $br-strong;
+    padding: 2px;
+  }
+
+  .explorer:hover {
+    @include btn-hover();
+  }
+
+  .explorer:active {
+    @include btn-active();
+  }
+
+  .page-title {
+    display: none;
+  }
+
+  .center {
+    min-width: calc(100% - 2rem);
+    max-width: calc(100% - 2rem);
+    margin: 0 1rem;
   }
 
   .home-title {
     font-size: 48px;
+  }
+
+  .right.sidebar {
+    min-width: calc(100% - 2rem);
+    max-width: calc(100% - 2rem);
+    margin: 0 1rem;
+  }
+
+  footer {
+    min-width: calc(100% - 2rem - 20px);
+    max-width: calc(100% - 2rem - 20px);
+    margin: 2rem 1rem 0;
   }
 }

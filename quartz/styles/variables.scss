@@ -91,16 +91,18 @@ $br-strong-outer: 30px;
 
 // "pop-out" effect for neumorphic elements
 @mixin neu-popout($offset) {
+  $blur: calc($offset * 2);
   box-shadow:
-    $offset $offset $neu-blur var(--neu-dark),
-    calc(0px - $offset) calc(0px - $offset) $neu-blur var(--neu-light);
+    $offset $offset $blur var(--neu-dark),
+    calc(0px - $offset) calc(0px - $offset) $blur var(--neu-light);
 }
 
 // "pop-in" effect for neumorphic elements
 @mixin neu-popin($offset) {
+  $blur: calc($offset * 2);
   box-shadow:
-    $offset $offset $neu-blur var(--neu-dark) inset,
-    calc(0px - $offset) calc(0px - $offset) $neu-blur var(--neu-light) inset;
+    $offset $offset $blur var(--neu-light),
+    calc(0px - $offset) calc(0px - $offset) $blur var(--neu-dark);
 }
 
 @mixin btn() {

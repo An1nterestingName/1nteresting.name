@@ -32,13 +32,10 @@ type DateComponentProps = {
 };
 
 function DateDisplay({ date, locale }: DateComponentProps) {
+  const padStart = (value: number): string => value.toString().padStart(2, "0");
   return (
     <time dateTime={date.toISOString()}>
-      {date.toLocaleDateString(locale, {
-        year: "numeric",
-        month: "short",
-        day: "2-digit",
-      })}
+      {date.getFullYear()}-{padStart(date.getUTCMonth() + 1)}-{padStart(date.getUTCDate())}
     </time>
   );
 }

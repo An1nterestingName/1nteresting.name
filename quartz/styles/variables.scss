@@ -82,8 +82,6 @@ $desktopGrid: (
   --neu-light: #ffffff;
 }
 
-$neu-blur: 8px; // Global blur value for neumorphic elements
-
 $br-regular: 10px;
 $br-regular-outer: 15px;
 $br-strong: 100px;
@@ -106,20 +104,22 @@ $br-strong-outer: 30px;
 }
 
 @mixin btn() {
-  @include neu-popin(4px);
+  @include neu-popout(2px);
   background-color: var(--neu-background);
+  border: none;
   transition:
     box-shadow 0.1s,
     border-color 0.1s,
-    scale 0.1s;
-  border: 2px solid transparent;
+    scale 0.1s,
+    background-color 0.4s,
+    color 0.4s;
 }
 
 @mixin btn-hover() {
-  @include neu-popout(4px);
-  border: 2px solid var(--secondary);
+  @include neu-popout(1px);
+  border: none;
 }
 
 @mixin btn-active() {
-  scale: 0.9;
+  @include neu-popin(1px);
 }

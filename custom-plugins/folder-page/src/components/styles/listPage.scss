@@ -1,0 +1,38 @@
+ul.section-ul {
+  list-style: none;
+  margin-top: 2em;
+  padding-left: 0;
+}
+
+li.section-li {
+  margin-bottom: 1em;
+
+  & > .section {
+    display: grid;
+    grid-template-columns: fit-content(8em) 3fr 1fr;
+
+    @media all and (max-width: 600px) {
+      & > .tags {
+        display: none;
+      }
+    }
+
+    & > .desc > h2 > a {
+      background-color: transparent;
+    }
+
+    & .meta {
+      margin: 0 1em 0 0;
+      // The lowest opacity that keeps 4.5:1 contrast in both default palettes.
+      opacity: 0.8;
+    }
+  }
+}
+
+.popover .section {
+  grid-template-columns: fit-content(8em) 1fr !important;
+
+  & > .tags {
+    display: none;
+  }
+}

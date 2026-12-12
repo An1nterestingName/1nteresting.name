@@ -30,77 +30,75 @@ Minecraft Version: 1.20.1
 > [!info]
 > All released versions are avaliable for archiving purposes. It is not recommended to use anything older than the Latest release.
 
-## Alpha 0.0.8 (Latest) (9th June 2024)
+## Alpha 0.0.8 (Latest)
+*Released on 2024-06-09*
 - Added custom Textures for the 'High Score' Items
-
 - Added a new Alias' Head Texture
-
 - Added custom signs for Crescent Bay Shops
-
 - Added a few items found inside the Edgeville Dungeon
-
 - Added a new menu Panorama
-
 - Added a new Logo
-
 - Added a few UI Changes
-
 - Some Paintings now use Fan Art
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/oyxwrmla3fmh53q/%255BAvid_Adventures%255D_v0.0.8.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/oyxwrmla3fmh53q/%255BAvid_Adventures%255D_v0.0.8.zip/file">Download</a>
 </div>
 
-## ACCESSSIBILITY UPDATE (1st April 2024)
+## ACCESSSIBILITY UPDATE
+*Released on 2024-04-01*
 - Introduced a few Accessibility Features
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/up4tz4ky868wdob/%255BAvid_Aventurea%255D_ACCESSSIBILITY_UPDATE_v0.0.6.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/up4tz4ky868wdob/%255BAvid_Aventurea%255D_ACCESSSIBILITY_UPDATE_v0.0.6.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.6 (24th February 2024)
+## Alpha 0.0.6
+*Released on 2024-02-24*
 - Added items relating to The Trial of The Pickaxe
-
 - OptiFine is no longer officially supported
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/xm2bg99dbf7fsl2/%255BAvid_Adventures%255D_v0.0.6_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/xm2bg99dbf7fsl2/%255BAvid_Adventures%255D_v0.0.6_ALPHA.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.5 (20th February 2024)
+## Alpha 0.0.5
+*Released on 2024-02-20*
 - Added texture for Sword of The Wind
-
 - Added new Title Screen Logo
-
 - Reorganised folder structure
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/s4lao2hibb1j0wi/%255BAvid_Adventures%255D_v0.0.5_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/s4lao2hibb1j0wi/%255BAvid_Adventures%255D_v0.0.5_ALPHA.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.4 (23rd January 2024)
+## Alpha 0.0.4
+*Released on 2024-01-23*
 - Added new Crescent Bay Textures
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/glltr9h85alosp1/%255BAvid_Adventures%255D_v0.0.4_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/glltr9h85alosp1/%255BAvid_Adventures%255D_v0.0.4_ALPHA.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.3 (21st January 2024)
+## Alpha 0.0.3
+*Released on 2024-01-21*
 - Fixed a bug with the Alias' Head Texture
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/l3420a1lruancoe/%255BAvid_Adventures%255D_v0.0.3_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/l3420a1lruancoe/%255BAvid_Adventures%255D_v0.0.3_ALPHA.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.2 (20th January 2024)
+## Alpha 0.0.2
+*Released on 2024-01-20*
 - Added temporary Alias' Head and Alias' Unbreaking Buckler Textures
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/xuo5dfrn6riighl/%255BAvid_Adventures%255D_v0.0.2_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/xuo5dfrn6riighl/%255BAvid_Adventures%255D_v0.0.2_ALPHA.zip/file">Download</a>
 </div>
 
-## Alpha 0.0.1 (7th January 2024)
+## Alpha 0.0.1
+*Released on 2024-01-07*
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/1iavtajogq93miu/%255BAvid_Adventures%255D_v0.0.1_ALPHA.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/1iavtajogq93miu/%255BAvid_Adventures%255D_v0.0.1_ALPHA.zip/file">Download</a>
 </div>

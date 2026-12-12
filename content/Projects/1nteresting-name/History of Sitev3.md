@@ -10,6 +10,7 @@ Sitev3 is the successor to [Sitev2](/Projects/1nteresting-name/History-of-Sitev1
 Below is the version history ("changelog") for Sitev3.
 
 # v3.0.0
+*Released on [UNSPECIFIED]*
 - Upgraded from Quartz 4 -> Quartz 5
 - Introduction of [Semantic Versioning](https://semver.org)
 - Rebuilt the visual theme from the ground up, it is now organised in a better manner and makes more frequent use of SCSS features. 

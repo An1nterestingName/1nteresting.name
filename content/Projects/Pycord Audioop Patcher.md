@@ -24,8 +24,8 @@ This is a small script designed to allow [pycord](https://github.com/Pycord-Deve
 > [!info]
 > All released versions are avaliable for archiving purposes. It is not recommended to use anything older than the Latest release.
 
-## Initial Release (Latest) (7th January 2025)
-
+## Initial Release (Latest)
+*Released on 2025-01-07*
 <div class="pill-container">
     <div class="pill-item"><a href="https://gist.github.com/An1nterestingName/41a74562163722161427895686436c51/raw/562e52f83afbf143e55c7589c50359fc762101d9/pycord-audioop-patcher.py">Download</a></div>
 </div>

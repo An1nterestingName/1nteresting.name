@@ -32,26 +32,27 @@ Minecraft Version: 1.20.4
 > [!info]
 > All released versions are avaliable for archiving purposes. It is not recommended to use anything older than the Latest release.
 
-## Patch 2 (Latest) (27th March 2024)
+## Patch 2 (Latest)
+*Released on 2024-02-27*
 - Fixed Idus Duplication
-
 - The player's XP is set to 0
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/f6pxk2wlvo6zgl7/ACC4_-_Goaty_and_JJ_Patch_2.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/f6pxk2wlvo6zgl7/ACC4_-_Goaty_and_JJ_Patch_2.zip/file">Download</a>
 </div>
 
-## Patch 1 (26th March 2024)
+## Patch 1
+*Released on 2024-03-26*
 - Added a Glow Effect to Key Items on the ground
-
 - Increased the time between repeatable miniboss waves
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/myad9a65tkfnzin/ACC4_-_Goaty_and_JJ_Patch_1.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/myad9a65tkfnzin/ACC4_-_Goaty_and_JJ_Patch_1.zip/file">Download</a>
 </div>
 
-## Initial Release (26th March 2024)
+## Initial Release
+*Released on 2024-03-26*
 
 <div class="pill-container">
-    <div class="pill-item"><a href="https://www.mediafire.com/file/fat8xc6952ees1s/ACC4_-_Goaty_and_JJ.zip/file">Download</a></div>
+    <a class="pill-item" href="https://www.mediafire.com/file/fat8xc6952ees1s/ACC4_-_Goaty_and_JJ.zip/file">Download</a>
 </div>

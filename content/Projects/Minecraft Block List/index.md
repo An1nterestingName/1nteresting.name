@@ -31,7 +31,8 @@ I am not associated with Mojang, Microsoft or the Minecraft Wiki in any capacity
 > [!info]
 > All released versions are avaliable for archiving purposes. It is not recommended to use anything older than the Latest release.
 
-## v1.0.0 (Latest) (6th July 2026)
+## v1.0.0 (Latest)
+*Released on 2026-07-06*
 The initial release. Contains all blocks between Alpha 1.0.17_04 to Release 1.5.2.
 <div class="pill-container">
     <a class="pill-item" href="https://to.1nteresting.name/blocks/repo">View Source Code</a>

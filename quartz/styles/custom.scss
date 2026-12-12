@@ -44,9 +44,11 @@
 
 * {
   transition:
-    background-color 0.4s,
-    box-shadow 0.4s,
-    color 0.4s;
+    background-color 0.2s,
+    box-shadow 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    fill 0.2s;
 }
 
 .page-title {
@@ -141,6 +143,16 @@
   text-align: center;
   padding-right: 20px;
   margin-top: 4px;
+
+  svg {
+    transition:
+      opacity 0.2s,
+      background-color 0.2s,
+      box-shadow 0.2s,
+      color 0.2s,
+      border-color 0.2s,
+      fill 0.2s;
+  }
 }
 
 .darkmode:hover,
@@ -213,11 +225,6 @@ a {
   border: 2px solid transparent;
   border-radius: 5px;
   padding: 0 1px;
-  transition:
-    border-color 0.2s,
-    background-color 0.4s,
-    box-shadow 0.4s,
-    color 0.4s;
 }
 
 a:hover {

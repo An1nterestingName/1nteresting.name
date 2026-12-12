@@ -9,11 +9,12 @@ interface Props {
 export { getDate };
 
 export function DateComponent({ date, locale }: Props) {
+  const padStart = (value: number): string => value.toString().padStart(2, "0");
   return (
     // We add 1 to the month because months start at 0 because someone making TypeScript decided to make months start at 0
     // for no logical reason so we have to add 1 here. This is stupid.
     <time datetime={date.toISOString()}>
-      {date.getFullYear()}-{date.getUTCMonth() + 1}-{date.getUTCDate()}
+      {date.getFullYear()}-{padStart(date.getMonth() + 1)}-{padStart(date.getDay())}
     </time>
   );
 }

@@ -1,31 +1,11 @@
 // @ts-nocheck - Required for inline scripts that run in browser context
-import { simplifySlug, resolveBasePath } from "@quartz-community/utils/path";
-import { processTrie } from "./order";
-import { compileSort } from "./sort";
-import { findRootFolder } from "./root";
-import { eventSlug } from "./slug";
-import { folderVaultPath, vaultPath } from "./vaultPath";
-import { FileTrieNode, entryPositionSlug, foldersContainingSlug, sameSlug } from "./trie";
-import {
-  STORAGE_KEY,
-  folderStartsCollapsed,
-  folderStateOptions,
-  readFolderStates,
-  writeFolderState,
-} from "./state";
-import {
-  clearList,
-  restoreScrollPosition,
-  saveScrollPositions,
-  scrollPositions,
-  takeSavedScrollPositions,
-} from "./scroll";
+import { resolveBasePath } from "@quartz-community/utils/path";
 import { revealMobileExplorer, setToggleExpanded } from "./mobile";
 
 const defaultFilterFn = (node) => node.slugSegment !== "tags";
 
 // Build trie from content index data
-async function buildFileTrie(dataFns, rootFolder, currentSlug) {
+async function buildFileTrie(dataFns, rootFolder) {
   try {
     const data = await fetchData;
 
@@ -42,8 +22,6 @@ async function buildFileTrie(dataFns, rootFolder, currentSlug) {
       console.warn("[Explorer] No content entries found");
       return null;
     }
-
-    const fallbackSlug = entryPositionSlug(entries, currentSlug);
 
     // `rootFolder`: show only that folder's contents
     const trie = findRootFolder(FileTrieNode.fromEntries(entries), rootFolder);
@@ -80,43 +58,10 @@ async function buildFileTrie(dataFns, rootFolder, currentSlug) {
 
     return {
       trie: processTrie(trie, { sortFn, filterFn, mapFn }, order),
-      fallbackSlug,
     };
   } catch (e) {
     console.error("Error building file trie:", e);
     return null;
-  }
-}
-
-/** Mirror Quartz's `.open` folder state as Obsidian's `is-collapsed` (for Obsidian themes). */
-function syncCollapsed(folderContainer) {
-  const outer = folderContainer?.nextElementSibling;
-  const item = folderContainer?.parentElement;
-  if (!outer || !item) return;
-  const collapsed = !outer.classList.contains("open");
-  item.classList.toggle("is-collapsed", collapsed);
-  folderContainer.querySelector(".folder-icon")?.classList.toggle("is-collapsed", collapsed);
-}
-
-/** Open or close a folder and remember its state (unless `useSavedState` is off). */
-function toggleFolder(folderContainer) {
-  const childFolderContainer = folderContainer?.nextElementSibling;
-  if (!childFolderContainer) return;
-  childFolderContainer.classList.toggle("open");
-  syncCollapsed(folderContainer);
-  const isCollapsed = !childFolderContainer.classList.contains("open");
-  const folderPath = folderContainer.dataset.folderpath;
-  const { useSavedState } = folderStateOptions(folderContainer.closest(".explorer")?.dataset ?? {});
-  try {
-    const next = writeFolderState(
-      localStorage.getItem(STORAGE_KEY),
-      useSavedState,
-      folderPath,
-      isCollapsed,
-    );
-    if (next !== null) localStorage.setItem(STORAGE_KEY, next);
-  } catch (e) {
-    console.error("[Explorer] Error saving folder state:", e);
   }
 }
 
@@ -143,118 +88,10 @@ function indicatorHidden(folderContainer) {
 // Render generation to prevent race conditions
 let currentRenderGeneration = 0;
 
-// Render the file tree
-function renderTree(
-  node,
-  container,
-  currentSlug,
-  folderBehavior,
-  folderState,
-  pathPrefix = "",
-  templates,
-  openFolders = new Set(),
-) {
-  // each explorer has its own templates (several explorers may be on a page)
-  const folderTemplate = templates?.folder;
-  const fileTemplate = templates?.file;
-
-  if (!folderTemplate || !fileTemplate) return;
-
-  const currentPath = pathPrefix ? pathPrefix + "/" + node.slugSegment : node.slugSegment;
-
-  if (node.isFolder) {
-    const clone = folderTemplate.content.cloneNode(true);
-    const folderContainer = clone.querySelector(".folder-container");
-    let folderButton = clone.querySelector(".folder-button");
-    const folderTitle = clone.querySelector(".folder-title");
-    const folderOuter = clone.querySelector(".folder-outer");
-    const contentUl = clone.querySelector(".content");
-
-    if (folderTitle) folderTitle.textContent = node.displayName || node.slugSegment;
-    if (folderContainer) {
-      folderContainer.dataset.folderpath = node.slug;
-      folderContainer.dataset.path = folderVaultPath(node) ?? currentPath;
-    }
-
-    if (folderBehavior === "link" && folderButton) {
-      const folderLink = document.createElement("a");
-      folderLink.className = folderButton.className;
-      const folderHref = simplifySlug(node.slug);
-      folderLink.href = resolveBasePath(folderHref || "");
-      if (folderTitle) {
-        folderLink.appendChild(folderTitle);
-      } else {
-        folderLink.textContent = node.displayName || node.slugSegment;
-      }
-      folderButton.replaceWith(folderLink);
-      folderButton = folderLink;
-    }
-
-    // the remembered state, else `folderDefaultState`
-    const isCollapsed = folderStartsCollapsed(
-      folderState.states,
-      node.slug,
-      folderState.folderDefaultState,
-    );
-
-    // if this folder holds the current page we want to open it anyways
-    if ((!isCollapsed || openFolders.has(node)) && folderOuter) {
-      folderOuter.classList.add("open");
-    }
-    syncCollapsed(folderContainer);
-
-    // Render children
-    if (node.children && node.children.length > 0 && contentUl) {
-      for (const child of node.children) {
-        renderTree(
-          child,
-          contentUl,
-          currentSlug,
-          folderBehavior,
-          folderState,
-          currentPath,
-          templates,
-          openFolders,
-        );
-      }
-    }
-
-    container.appendChild(clone);
-  } else if (node.data) {
-    const clone = fileTemplate.content.cloneNode(true);
-    const link = clone.querySelector("a");
-    if (link) {
-      link.href = resolveBasePath(node.data.slug);
-      const path = vaultPath(node.data);
-      if (path) link.dataset.path = path;
-      const linkText = link.querySelector(".nav-file-title-content") ?? link;
-      linkText.textContent = node.displayName || node.slugSegment;
-      if (sameSlug(node.data.slug, currentSlug)) {
-        link.classList.add("active", "is-active");
-      }
-    }
-    container.appendChild(clone);
-  }
-}
-
 async function handleNavOrRender(e) {
   const thisGeneration = ++currentRenderGeneration;
   try {
-    const currentSlug = eventSlug(e.detail?.url, document.body?.dataset?.slug);
     const allExplorers = document.querySelectorAll("div.explorer");
-    // After an SPA navigation: where the explorers were on the previous page. A re-render of
-    // the same page ("render") keeps them where they are.
-    const scrollTo =
-      e.type === "render"
-        ? scrollPositions(Array.from(allExplorers, (x) => x.querySelector(".explorer-ul")))
-        : takeSavedScrollPositions();
-
-    let storedFolderStates = null;
-    try {
-      storedFolderStates = localStorage.getItem(STORAGE_KEY);
-    } catch (e) {
-      console.error("[Explorer] Error loading saved state:", e);
-    }
 
     for (const [explorerIndex, explorer] of Array.from(allExplorers).entries()) {
       const explorerUl = explorer.querySelector(".explorer-ul");
@@ -262,57 +99,10 @@ async function handleNavOrRender(e) {
         console.warn("[Explorer] No explorer-ul found");
         continue;
       }
-
-      // Clear existing content. The `.overflow-end` marker stays, last: the scroll fade
-      // (OverflowList) observes it, and replacing it left the fade watching a detached one (#16).
-      clearList(explorerUl);
-
-      // Get data functions configuration
-      const dataFns = explorer.dataset.dataFns;
-      const folderBehavior = explorer.dataset.behavior || "collapse";
-      const { folderDefaultState, useSavedState } = folderStateOptions(explorer.dataset);
-      const folderState = {
-        states: readFolderStates(storedFolderStates, useSavedState),
-        folderDefaultState,
-      };
       const templates = {
         folder: explorer.querySelector("template.template-folder"),
         file: explorer.querySelector("template.template-file"),
       };
-
-      // Build and render the tree
-      const built = await buildFileTrie(dataFns, explorer.dataset.rootFolder, currentSlug);
-      const trie = built?.trie;
-
-      // Check if another nav event started while we were fetching
-      if (thisGeneration === currentRenderGeneration) {
-        if (trie && trie.children && trie.children.length > 0) {
-          // Clear again before rendering to ensure clean state
-          const end = clearList(explorerUl);
-
-          const openFolders = foldersContainingSlug(trie, currentSlug, built.fallbackSlug);
-          const tree = document.createDocumentFragment();
-          for (const child of trie.children) {
-            renderTree(
-              child,
-              tree,
-              currentSlug,
-              folderBehavior,
-              folderState,
-              "",
-              templates,
-              openFolders,
-            );
-          }
-          end.before(tree);
-        } else {
-          console.warn("[Explorer] No trie or empty children");
-        }
-
-        // restore the scroll position, or bring the current page into view
-        restoreScrollPosition(explorerUl, scrollTo[explorerIndex]);
-      }
-      // (a newer nav event started while fetching: it renders the tree instead)
 
       // Always set up event listeners, regardless of render generation
       const cleanupHandlers = [];
@@ -404,5 +194,4 @@ document.addEventListener("render", handleNavOrRender);
 
 document.addEventListener("prenav", () => {
   const explorers = document.querySelectorAll("div.explorer");
-  saveScrollPositions(Array.from(explorers, (x) => x.querySelector(".explorer-ul")));
 });

@@ -6,7 +6,36 @@ const OverflowList = ({
 }: JSX.HTMLAttributes<HTMLUListElement> & { id: string }) => {
   return (
     <ul {...props} class={[props.class, "overflow"].filter(Boolean).join(" ")} id={props.id}>
-      {children}
+      <li>
+        <a class="sidebar-button" href="/">
+          Home
+        </a>
+      </li>
+      <li>
+        <a class="sidebar-button" href="/Projects">
+          Projects
+        </a>
+      </li>
+      <li>
+        <a class="sidebar-button" href="/Blog">
+          Blog
+        </a>
+      </li>
+      <li>
+        <a class="sidebar-button" href="/Scribbles">
+          Scribbles
+        </a>
+      </li>
+      <li>
+        <a class="sidebar-button small" href="/Links">
+          Links
+        </a>
+      </li>
+      <li>
+        <a class="sidebar-button small" href="/Explorer">
+          All Pages
+        </a>
+      </li>
       <li class="overflow-end" />
     </ul>
   );

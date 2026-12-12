@@ -83,8 +83,6 @@ export function revealMobileExplorer(
   }
 
   try {
-    mobileExplorer.classList.remove("hide-until-loaded");
-
     if (mobileExplorer.checkVisibility && mobileExplorer.checkVisibility()) {
       explorer.classList.add("collapsed");
       setToggleExpanded(explorer, false);

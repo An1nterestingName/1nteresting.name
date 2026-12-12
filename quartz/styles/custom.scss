@@ -182,6 +182,15 @@
   padding: 4px 8px 0px;
 }
 
+.center > .page-header {
+  &:has(~ .hide-date),
+  &:has(~ .popover-hint .hide-date) {
+    .content-meta time {
+      display: none;
+    }
+  }
+}
+
 img {
   @include neu-popout(2px);
   border: 2px solid var(--neu-background);

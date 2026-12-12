@@ -1,6 +1,7 @@
 ---
 title: Home
 comments: false
+cssclass: hide-date
 ---
 
 <div style="padding-top: 200px">

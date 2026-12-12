@@ -213,7 +213,11 @@ a {
   border: 2px solid transparent;
   border-radius: 5px;
   padding: 0 1px;
-  transition: border-color 0.1s;
+  transition:
+    border-color 0.2s,
+    background-color 0.4s,
+    box-shadow 0.4s,
+    color 0.4s;
 }
 
 a:hover {

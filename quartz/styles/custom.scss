@@ -165,6 +165,50 @@
   @include btn-active();
 }
 
+.search-bar {
+  @include btn();
+  border-radius: $br-strong;
+}
+
+.search-bar:hover {
+  @include btn-hover();
+}
+
+.search-bar:focus {
+  @include btn-active();
+}
+
+.search-layout.display-results {
+  @include neu-popout(2px);
+  border-radius: $br-regular-outer;
+  border: none;
+  margin-right: 10px;
+  .prompt-results {
+    padding: 8px;
+  }
+  a {
+    @include btn();
+    margin-bottom: 8px;
+    padding: 4px;
+    border-radius: $br-regular;
+  }
+
+  a:hover,
+  a.is-selected {
+    @include btn-hover();
+  }
+
+  a:active {
+    @include btn-active();
+  }
+}
+
+.search-preview {
+  @include neu-popout(2px);
+  border-radius: $br-regular-outer;
+  border: none;
+}
+
 .section-ul {
   @include neu-popout(2px);
   border-radius: $br-regular-outer;

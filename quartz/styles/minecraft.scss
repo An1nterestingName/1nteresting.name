@@ -59,6 +59,7 @@ $ten: Ten, Inter, Arial, sans-serif;
 }
 
 @mixin mc-button-active() {
+  @include mc-button-hover();
   scale: 1;
   border-bottom: 0px !important;
 }

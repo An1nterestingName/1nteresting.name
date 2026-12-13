@@ -460,6 +460,11 @@ footer {
       opacity: 1;
     }
   }
+
+  .folder-outer > ul {
+    border: 0px;
+    margin-left: 0px;
+  }
 }
 
 .tree-item {

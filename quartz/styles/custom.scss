@@ -417,8 +417,12 @@ footer {
   color: var(--darkgray);
 }
 
+.platform-container.disabled {
+  @include btn-active();
+}
+
 .platform-container:hover.disabled {
-  @include btn();
+  @include btn-active();
 }
 
 .platform-container:active {

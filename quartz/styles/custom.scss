@@ -441,9 +441,32 @@ footer {
 
 .explorer {
   @include neu-popout(2px);
-  border-radius: $br-regular;
-  padding: 8px 8px 0;
+  border-radius: $br-regular-outer;
+  padding: 2px 2px 0;
   margin-top: 16px;
+}
+
+.explorer-content {
+  margin: 0 0 -4px;
+
+  .explorer-ul {
+    overscroll-behavior: auto;
+
+    li > a {
+      opacity: 1;
+    }
+  }
+}
+
+.tree-item {
+  @include neu-popin(2px);
+  border-radius: $br-regular;
+  margin: 6px;
+  padding: 2px;
+}
+
+.nav-folder-title {
+  margin-left: 6px;
 }
 
 // -- Mobile-specific patches --

@@ -7,17 +7,23 @@ const Header = HeaderConstructor()
 // but it works and I have no clue how to do anything better.
 //
 // I also have no clue how to make it not be an implicit any, and it causes no issues, so I'm just going to ignore it.
-const BeforeBodyComponent = ({componentData, beforeBody}) => {
+const BeforeBodyComponent = ({ componentData, beforeBody }) => {
   let BreadcrumbContainer = beforeBody[0]
   let ArticleTitle = beforeBody[1]
   let ContentMeta = beforeBody[2]
+  let Explorer = beforeBody[3]
   return (
-    <div class="popover-hint">
-      <BreadcrumbContainer {...componentData} />
-      <div class="page-title-container">
-        <ArticleTitle {...componentData} />
-        <ContentMeta {...componentData} />
+    <div>
+      <div class="page-header">
+        <div class="popover-hint">
+          <BreadcrumbContainer {...componentData} />
+          <div class="page-title-container">
+            <ArticleTitle {...componentData} />
+            <ContentMeta {...componentData} />
+          </div>
+        </div>
       </div>
+      <Explorer {...componentData} />
     </div>
   )
 }
@@ -41,7 +47,6 @@ export const DefaultFrame: PageFrame = {
     footer,
     sidebars,
   }: PageFrameProps) {
-
     return (
       <>
         <aside class="left sidebar" data-sidebar-mode={sidebars?.left ?? "fit"}>
@@ -50,14 +55,7 @@ export const DefaultFrame: PageFrame = {
           ))}
         </aside>
         <main class="center">
-          <div class="page-header">
-            <Header {...componentData}>
-              {header.map((HeaderComponent) => (
-                <HeaderComponent {...componentData} />
-              ))}
-            </Header>
-            <BeforeBodyComponent componentData={componentData} beforeBody={beforeBody} />
-          </div>
+          <BeforeBodyComponent componentData={componentData} beforeBody={beforeBody} />
           <Content {...componentData} />
           <div class="page-footer">
             {afterBody.map((BodyComponent) => (

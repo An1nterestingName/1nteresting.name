@@ -1,2 +1,2 @@
-export { default as Explorer } from "./components/Explorer";
-export type { ExplorerOptions } from "./components/Explorer";
+export { default as Explorer } from "./components/SidebarMenu";
+export type { ExplorerOptions } from "./components/SidebarMenu";

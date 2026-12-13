@@ -50,7 +50,7 @@ export interface OverflowListFactory {
 }
 
 export default (): OverflowListFactory => {
-  const id = `explorer-list-${numLists++}`;
+  const id = `sidebar-list-${numLists++}`;
 
   return {
     id,

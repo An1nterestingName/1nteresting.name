@@ -91,12 +91,12 @@ let currentRenderGeneration = 0;
 async function handleNavOrRender(e) {
   const thisGeneration = ++currentRenderGeneration;
   try {
-    const allExplorers = document.querySelectorAll("div.explorer");
+    const allExplorers = document.querySelectorAll("div.sidebar-menu");
 
     for (const [explorerIndex, explorer] of Array.from(allExplorers).entries()) {
-      const explorerUl = explorer.querySelector(".explorer-ul");
+      const explorerUl = explorer.querySelector(".sidebar-ul");
       if (!explorerUl) {
-        console.warn("[Explorer] No explorer-ul found");
+        console.warn("[Explorer] No sidebar-ul found");
         continue;
       }
       const templates = {
@@ -107,10 +107,10 @@ async function handleNavOrRender(e) {
       // Always set up event listeners, regardless of render generation
       const cleanupHandlers = [];
 
-      const explorerButtons = explorer.getElementsByClassName("explorer-toggle");
+      const explorerButtons = explorer.getElementsByClassName("sidebar-toggle");
       for (const button of explorerButtons) {
         const clickHandler = function () {
-          const nearestExplorer = this.closest(".explorer");
+          const nearestExplorer = this.closest(".sidebar-menu");
           if (!nearestExplorer) return;
           const explorerCollapsed = nearestExplorer.classList.toggle("collapsed");
           setToggleExpanded(nearestExplorer, !explorerCollapsed);
@@ -181,7 +181,7 @@ async function handleNavOrRender(e) {
       }
     }
 
-    for (const explorer of document.getElementsByClassName("explorer")) {
+    for (const explorer of document.getElementsByClassName("sidebar-menu")) {
       revealMobileExplorer(explorer, document.documentElement);
     }
   } catch (err) {
@@ -193,5 +193,5 @@ document.addEventListener("nav", handleNavOrRender);
 document.addEventListener("render", handleNavOrRender);
 
 document.addEventListener("prenav", () => {
-  const explorers = document.querySelectorAll("div.explorer");
+  const explorers = document.querySelectorAll("div.sidebar-menu");
 });

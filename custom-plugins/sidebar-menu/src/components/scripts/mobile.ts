@@ -21,9 +21,9 @@ export interface ExplorerLike {
   classList: {
     add(token: string): void;
   };
-  querySelector(selector: ".mobile-explorer"): MobileToggleLike | null;
-  querySelector(selector: ".explorer-content"): ExplorerContentLike | null;
-  querySelectorAll(selector: ".explorer-toggle"): ArrayLike<ToggleLike>;
+  querySelector(selector: ".mobile-sidebar"): MobileToggleLike | null;
+  querySelector(selector: ".sidebar-content"): ExplorerContentLike | null;
+  querySelectorAll(selector: ".sidebar-toggle"): ArrayLike<ToggleLike>;
 }
 
 export interface DocumentRootLike {
@@ -45,7 +45,7 @@ export function setToggleExpanded(
   explorer: Pick<ExplorerLike, "querySelectorAll">,
   expanded: boolean,
 ): void {
-  for (const toggle of Array.from(explorer.querySelectorAll(".explorer-toggle"))) {
+  for (const toggle of Array.from(explorer.querySelectorAll(".sidebar-toggle"))) {
     toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
   }
 }
@@ -66,10 +66,10 @@ export function revealMobileExplorer(
   docElement: DocumentRootLike,
   getDisplay: (el: ExplorerContentLike) => string = defaultGetDisplay,
 ): void {
-  const mobileExplorer = explorer.querySelector(".mobile-explorer");
+  const mobileExplorer = explorer.querySelector(".mobile-sidebar");
   if (!mobileExplorer) return;
 
-  const explorerContent = explorer.querySelector(".explorer-content");
+  const explorerContent = explorer.querySelector(".sidebar-content");
   const contentStyle =
     explorerContent?.style &&
     explorerContent.style.display !== "none" &&

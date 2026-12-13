@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import Explorer from "../src/components/Explorer";
+import Explorer from "../src/components/SidebarMenu";
 import inlineScript from "./__mocks__/scriptMock";
 
 describe("Explorer Component", () => {

@@ -1,60 +1,60 @@
 @media all and (max-width: 800px) {
-  .page > #quartz-body > :not(.sidebar.left:has(.explorer)) {
+  .page > #quartz-body > :not(.sidebar-menu.left:has(.sidebar)) {
     transition: transform 300ms ease-in-out;
   }
-  .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
+  .page > #quartz-body.lock-scroll > :not(.sidebar-menu.left:has(.sidebar)) {
     transform: translateX(100dvw);
     transition: transform 300ms ease-in-out;
   }
-  .page > #quartz-body .sidebar.left:has(.explorer) {
+  .page > #quartz-body .sidebar-menu.left:has(.sidebar) {
     box-sizing: border-box;
     position: sticky;
     background-color: var(--light);
     padding: 1rem 0 1rem 0;
     margin: 0;
   }
-  .page > #quartz-body .hide-until-loaded ~ .explorer-content {
+  .page > #quartz-body .hide-until-loaded ~ .sidebar-content {
     display: none;
   }
 }
 
-.explorer {
+.sidebar-menu {
   display: flex;
   flex-direction: column;
   overflow-y: hidden;
   min-height: 1.2rem;
   flex: 0 1 auto;
 }
-.explorer.collapsed {
+.sidebar-menu.collapsed {
   flex: 0 1 1.2rem;
 }
 @media not all and (max-width: 800px) {
-  // in a one-screen sidebar the explorer gives up its height before the components below it
+  // in a one-screen sidebar the sidebar gives up its height before the components below it
   // (recent notes and the like), and scrolls instead: they stay readable, as before Quartz 5.1
-  .explorer {
+  .sidebar-menu {
     flex-shrink: 1000;
   }
-  // size the collapsed explorer to its title instead of a fixed 1.2rem, so
+  // size the collapsed sidebar to its title instead of a fixed 1.2rem, so
   // themes with a larger heading font-size / line-height don't clip it
-  .explorer.collapsed {
+  .sidebar-menu.collapsed {
     flex: 0 0 auto;
   }
-  .explorer.collapsed > .explorer-content {
+  .sidebar-menu.collapsed > .sidebar-content {
     height: 0;
     margin-top: 0;
     visibility: hidden;
   }
 }
-.explorer.collapsed .fold {
+.sidebar-menu.collapsed .fold {
   transform: rotateZ(-90deg);
 }
-.explorer .fold {
+.sidebar-menu .fold {
   margin-left: 0.5rem;
   transition: transform 0.3s ease;
   opacity: 0.8;
 }
 @media all and (max-width: 800px) {
-  .explorer {
+  .sidebar-menu {
     order: -1;
     height: initial;
     overflow: hidden;
@@ -64,30 +64,30 @@
     margin-bottom: auto;
   }
 }
-.explorer button.mobile-explorer {
+.sidebar-menu button.mobile-sidebar {
   display: none;
 }
-.explorer button.desktop-explorer {
+.sidebar-menu button.desktop-sidebar {
   display: flex;
 }
 @media all and (max-width: 800px) {
-  .explorer button.mobile-explorer {
+  .sidebar-menu button.mobile-sidebar {
     display: flex;
   }
-  .explorer button.desktop-explorer {
+  .sidebar-menu button.desktop-sidebar {
     display: none;
   }
 }
-.explorer svg {
+.sidebar-menu svg {
   pointer-events: all;
   transition: transform 0.35s ease;
 }
-.explorer svg > polyline {
+.sidebar-menu svg > polyline {
   pointer-events: none;
 }
 
-button.mobile-explorer,
-button.desktop-explorer {
+button.mobile-sidebar,
+button.desktop-sidebar {
   background-color: transparent;
   border: none;
   text-align: left;
@@ -97,37 +97,37 @@ button.desktop-explorer {
   display: flex;
   align-items: center;
 }
-button.mobile-explorer h2,
-button.desktop-explorer h2 {
+button.mobile-sidebar h2,
+button.desktop-sidebar h2 {
   font-size: 1rem;
   display: inline-block;
   margin: 0;
 }
 
-.explorer-content {
+.sidebar-content {
   list-style: none;
   overflow: hidden;
   overflow-y: auto;
   margin-top: 0.5rem;
 }
-.explorer-content ul {
+.sidebar-content ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
-.explorer-content ul.explorer-ul {
+.sidebar-content ul.sidebar-ul {
   overscroll-behavior: contain;
 }
-.explorer-content ul li > a {
+.sidebar-content ul li > a {
   color: var(--dark);
   opacity: 0.75;
   pointer-events: all;
 }
-.explorer-content ul li > a.active {
+.sidebar-content ul li > a.active {
   opacity: 1;
   color: var(--tertiary);
 }
-.explorer-content .folder-outer {
+.sidebar-content .folder-outer {
   visibility: collapse;
   display: grid;
   grid-template-rows: 0fr;
@@ -135,11 +135,11 @@ button.desktop-explorer h2 {
   transition-duration: 0.3s;
   transition-timing-function: ease-in-out;
 }
-.explorer-content .folder-outer.open {
+.sidebar-content .folder-outer.open {
   visibility: visible;
   grid-template-rows: 1fr;
 }
-.explorer-content .folder-outer > ul {
+.sidebar-content .folder-outer > ul {
   overflow: hidden;
   margin-left: 6px;
   padding-left: 0.8rem;
@@ -213,26 +213,26 @@ li:has(> .folder-outer:not(.open)) > .folder-container > .folder-icon > svg {
 }
 
 @media all and (max-width: 800px) {
-  .explorer.collapsed {
+  .sidebar-menu.collapsed {
     flex: 0 0 34px;
   }
-  .explorer.collapsed > .explorer-content {
+  .sidebar-menu.collapsed > .sidebar-content {
     transform: translateX(-100vw);
     visibility: hidden;
   }
-  .explorer:not(.collapsed) {
+  .sidebar-menu:not(.collapsed) {
     flex: 0 0 34px;
   }
-  .explorer:not(.collapsed) > .explorer-content {
+  .sidebar-menu:not(.collapsed) > .sidebar-content {
     transform: translateX(0);
     visibility: visible;
   }
-  .explorer .explorer-content {
+  .sidebar-menu .sidebar-content {
     box-sizing: border-box;
     z-index: 100;
     // Fixed, so the screen-wide panel starts at the screen's edge. Absolute, it started at the
     // sidebar's (16px in) and, though slid out of view, widened the page's layout viewport on
-    // phones by that much (horizontal scroll on every page with the explorer).
+    // phones by that much (horizontal scroll on every page with the sidebar).
     position: fixed;
     top: 0;
     left: 0;
@@ -251,21 +251,21 @@ li:has(> .folder-outer:not(.open)) > .folder-container > .folder-icon > svg {
     max-height: 100dvh;
     visibility: hidden;
   }
-  .explorer .mobile-explorer {
+  .sidebar-menu .mobile-sidebar {
     margin: 0;
     padding: 5px;
     z-index: 101;
   }
-  .explorer .mobile-explorer.hide-until-loaded {
+  .sidebar-menu .mobile-sidebar.hide-until-loaded {
     display: none;
   }
-  .explorer .mobile-explorer .lucide-menu {
+  .sidebar-menu .mobile-sidebar .lucide-menu {
     stroke: var(--darkgray);
   }
 }
 
 @media all and (max-width: 800px) {
-  .mobile-no-scroll .explorer-content > .explorer-ul {
+  .mobile-no-scroll .sidebar-content > .sidebar-ul {
     overscroll-behavior: contain;
   }
 }

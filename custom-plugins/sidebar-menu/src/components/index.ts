@@ -1,2 +1,2 @@
-export { default as Explorer } from "./Explorer";
-export type { ExplorerOptions } from "./Explorer";
+export { default as Explorer } from "./SidebarMenu";
+export type { ExplorerOptions } from "./SidebarMenu";

@@ -19,6 +19,12 @@
       "commit": "local",
       "installedAt": "2026-11-22T21:25:12.678Z"
     },
+    "explorer": {
+      "source": "./custom-plugins/explorer",
+      "resolved": "/mnt/Shared/sitev3/custom-plugins/explorer",
+      "commit": "local",
+      "installedAt": "2026-12-13T21:18:57.361Z"
+    },
     "folder-page": {
       "source": "./custom-plugins/folder-page/",
       "resolved": "/mnt/Shared/sitev3/custom-plugins/folder-page",

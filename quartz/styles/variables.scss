@@ -107,12 +107,6 @@ $br-strong-outer: 25px;
   @include neu-popout(2px);
   background-color: var(--neu-background);
   border: none;
-  transition:
-    box-shadow 0.2s,
-    border-color 0.2s,
-    scale 0.2s,
-    background-color 0.2s,
-    color 0.2s;
 }
 
 @mixin btn-hover() {

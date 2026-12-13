@@ -203,7 +203,7 @@
 .section-ul {
   @include neu-popout(2px);
   border-radius: $br-regular-outer;
-  padding: 8px 8px 1px 8px;
+  padding: 10px 10px 2px;
 }
 
 .section-li {
@@ -442,12 +442,12 @@ footer {
 .explorer {
   @include neu-popout(2px);
   border-radius: $br-regular-outer;
-  padding: 2px 2px 0;
+  padding: 4px 4px 0;
   margin-top: 16px;
 }
 
 .explorer-content {
-  margin: 0 0 -4px;
+  margin: 0 0 -2px;
 
   .explorer-ul {
     overscroll-behavior: auto;

@@ -92,7 +92,7 @@
 
 .breadcrumb-container {
   @include neu-popin(2px);
-  border-radius: $br-strong;
+  border-radius: 16px; // This is the intended height / 2, prevents issues if there is a line wrap but otherwise behaves like $br-strong
   margin: 6px 4px 8px 4px;
   padding: 4px;
 }

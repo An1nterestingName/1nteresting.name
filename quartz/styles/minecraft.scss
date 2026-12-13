@@ -43,10 +43,14 @@ $ten: Ten, Inter, Arial, sans-serif;
   box-shadow: 0 0 0 2px black;
   text-align: center;
   transition:
-    border-bottom 0s,
     opacity 0.2s,
-    box-shadow 0.1s,
-    border-radius 0.1s;
+    background-color 0.2s,
+    box-shadow 0.2s,
+    color 0.2s,
+    border-color 0.2s,
+    fill 0.2s,
+    border-radius 0.2s,
+    border-bottom 0s;
 }
 
 @mixin mc-button-hover() {

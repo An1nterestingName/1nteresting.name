@@ -270,11 +270,18 @@ img {
 }
 
 iframe {
+  @include neu-popout(2px);
+  border: 2px solid var(--neu-background);
+  border-radius: $br-regular;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+
+.small-page {
   @include neu-popout(4px); // Displays as if 1px
   border: 2px solid var(--neu-background);
   border-radius: calc($br-regular * 2);
   width: calc(100% - 16px); // Set this to be 100% - border thickness * 2 if it changes.
-  height: 800px;
   zoom: 0.5;
   margin-bottom: 40px;
 }

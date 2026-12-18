@@ -18,13 +18,13 @@ It's hosted on [GitHub Pages](https://pages.github.com/) and uses a themed versi
 
 # Images
 
-<iframe src="/index" inert> </iframe>
+<iframe class="small-page" src="/index" inert> </iframe>
 <br>
 
-<iframe src="/Projects" inert> </iframe>
+<iframe class="small-page" src="/Projects" inert> </iframe>
 <br>
 
-<iframe src="/Links" inert> </iframe>
+<iframe class="small-page" src="/Links" inert> </iframe>
 
 Footnote: [^1]
 

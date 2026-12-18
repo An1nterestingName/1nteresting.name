@@ -289,6 +289,25 @@ a:hover {
   border: 2px solid var(--secondary);
 }
 
+.popover-inner {
+  @include neu-popout(2px);
+  border: none;
+
+  .popover-hint:first-child {
+    @include neu-popout(2px);
+    border-radius: $br-strong-outer $br-strong-outer $br-regular-outer $br-regular-outer;
+    padding: 4 6px;
+    margin-top: 10px;
+
+    &:has(~ .hide-date),
+    &:has(~ .popover-hint .hide-date) {
+      .content-meta time {
+        display: none;
+      }
+    }
+  }
+}
+
 .footnotes {
   @include neu-popout(2px);
   border: none;

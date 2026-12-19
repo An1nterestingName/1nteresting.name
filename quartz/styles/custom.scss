@@ -504,6 +504,63 @@ footer {
   margin-left: 6px;
 }
 
+// /Blog/Sitev3-is-here
+
+.horizontal-comparison-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.vertical-comparison-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sitev2-breadcrumb-element {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  text-align: center;
+}
+
+.sitev2-breadcrumb-link {
+  background-color: transparent;
+  border: 0px !important;
+}
+
+.sitev2-breadcrumb-separator {
+  margin: 0 0 0 0.5rem;
+  padding: 0;
+  line-height: normal;
+}
+
+.sitev2-button {
+  display: block;
+  width: 236px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin: 10px;
+  text-align: center;
+  box-shadow:
+    4px 4px 10px var(--neu-dark) inset,
+    -4px -4px 10px var(--neu-light) inset;
+  background-color: transparent;
+  border-radius: 5px !important;
+  &:hover {
+    box-shadow:
+      4px 4px 10px var(--neu-dark),
+      -4px -4px 10px var(--neu-light);
+  }
+}
+
+.sitev3-breadcrumb-link {
+  background-color: transparent;
+}
+
 // -- Mobile-specific patches --
 
 @media all and ($mobile) {

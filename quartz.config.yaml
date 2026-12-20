@@ -199,7 +199,7 @@ plugins:
       group: toolbar
       display: desktop-only
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
       provider: giscus
       options:
@@ -210,6 +210,7 @@ plugins:
         lang: en
         inputPosition: top
         mapping: pathname
+        strict: false
         # Uncomment if testing local changes to /static/giscus
         # themeUrl: http://localhost:8080/static/giscus
     layout:

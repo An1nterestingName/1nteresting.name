@@ -11,12 +11,63 @@ Below is the version history ("changelog") for Sitev3.
 
 # v3.0.0
 *Released on [UNSPECIFIED]*
-- Upgraded from Quartz 4 -> Quartz 5
-- Introduction of [Semantic Versioning](https://semver.org)
-- Rebuilt the visual theme from the ground up, it is now organised in a better manner and makes more frequent use of SCSS features. 
-- Improved support for mobile devices, including a revamped top bar, which now contains a button to open more sidebar features.
+This release has a corresponding [Blog Post](/Blog/Sitev3-is-here).
+## General
+- Upgraded from Quartz 4.5.2 -> Quartz 5.5.0
+- Introduced a versioning system similar to [Semantic Versioning](https://semver.org).
+  - Releases are denoted with `MAJOR.MINOR.PATCH`, where `MAJOR` updates are for upgrading to a newer version of Quartz, `MINOR` updates are whenever new content or features are added, and `PATCH` releases are for bugfixes.
+  - Content additions (new [Blog Posts](/Blog/index) and [Scribbles](/Scribbles/index)) do not increment the version number.
 - Dates are now formatted in [ISO8601](https://www.iso.org/iso-8601-date-and-time-format.html) in all instances.
-- Adjusted the Home page to include more information, and made the information presented more up-to-date.
 - Scribbles now display their primary image when they are being previewed in an external service, such as Discord.
-- Adjusted the [1nteresting.name](Projects/1nteresting-name/index) Project to use multiple pages, for information such as license information, changelogs and more.
-- Various other Projects have had some minor adjustments and updates made.
+- The AI-generated Content Disclosure Component has been removed.
+
+## Visual Changes
+- The visual theme has been rebuilt from the ground up.
+  - All neumorphic components have been updated.
+    - All neumorphic components now have a decreased pop distance and a decreased blur effect. (the blur is now `pop distance * 1.5`)
+    - All neumorphic components that pop-in are no longer `inset`, but instead now use a reversed version of the pop-out effect.
+    - All neumorphic components use slightly altered colours to improve contrast.
+    - All neumorphic components now follow standardised `border-radius` values.
+  - The following components are now neumorphic:
+    - Search Menu
+    - Page Preview
+    - Page Header
+    - [Explorer](/Explorer) elements
+    - Footnotes
+  - The following components have been adjusted:
+    - The entire site title (the 'Name' text on the top left of the screen) can now be clicked, instead of just the text.
+    - The [Links](/Links) button in the sidebar is now small.
+    - The header for the Graph View is now centered.
+    - The header for the Table of Contents is now centered.
+    - The header for Footnotes is now centered.
+- Improved support for mobile devices.
+  - The left sidebar is now collapsed into a top bar.
+    - The top bar consists of a hamburger button, the Search button and the Light/Dark Mode button.
+    - The top bar can be expanded by tapping the hamburger button.
+    - After expanding the top bar, the links to various pages on the site are shown, alongside the other top bar buttons.
+    - The site title (the 'Name' text on the top left of the screen on desktop) is no longer present on mobile.
+  - The links to various pages on the site are no longer shown at the bottom of a page, before the footer.
+  - The Graph View is now shown at the bottom of a page, before the footer.
+
+## Page Adjustments
+- Adjusted the Home page.
+  - Additional information has been added.
+  - Adjusted information to correct issues.
+- Some adjustments have been made to various [Projects](/Projects/index).
+  - [1nteresting.name](/Projects/1nteresting-name/index)
+    - This Project now uses multiple pages.
+    - Credits have been moved to its own page, [Credits and License Information](/Projects/1nteresting-name/Credits-and-License-Information) and combined with License Information.
+    - Information on Contributing has been added on its own page, [Contributing](/Projects/1nteresting-name/Contributing).
+    - Documentation on how to run the site locally for development purposes has been added on its own page, [Running Locally](/Projects/1nteresting-name/Running-Locally).
+    - History has been rewritten and moved to [History of Sitev1 and Sitev2](/Projects/1nteresting-name/History-of-Sitev1-and-Sitev2).
+    - Changelogs have been added in [History of Sitev3](/Projects/1nteresting-name/History-of-Sitev3).
+  - Various Projects have been adjusted to fix formatting errors and display dates in ISO8601.
+  
+## Bug Fixes
+- Various bugs have been fixed.
+
+## Known Issues
+- Comments are currently disabled.
+  - They will be re-enabled in a future update.
+- When switching between Mobile and Desktop view, (which can be done by resizing the window on Desktop) certain components of the left sidebar/top bar do not behave as expected.
+  - This issue can be mitigated by refreshing the page.

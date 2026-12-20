@@ -191,8 +191,8 @@ main {
   .btn.rounded-md:active,
   .gsc-reply-box .form-control:focus-within {
     box-shadow:
-      1px 1px 1.5px var(--neu-light),
-      -1px -1px 1.5px var(--neu-dark);
+      2px 2px 3px var(--neu-light),
+      -2px -2px 3px var(--neu-dark);
   }
 
   .gsc-comment-box-markdown-hint {

@@ -1,99 +1,88 @@
-/*! MIT License
- * Copyright (c) 2018 GitHub Inc.
- * https://github.com/primer/primitives/blob/main/LICENSE
- */
-
+@import "base.css";
 main {
-  --color-prettylights-syntax-comment: #8b949e;
-  --color-prettylights-syntax-constant: #79c0ff;
-  --color-prettylights-syntax-entity: #d2a8ff;
-  --color-prettylights-syntax-storage-modifier-import: #c9d1d9;
-  --color-prettylights-syntax-entity-tag: #7ee787;
-  --color-prettylights-syntax-keyword: #ff7b72;
-  --color-prettylights-syntax-string: #a5d6ff;
-  --color-prettylights-syntax-variable: #ffa657;
-  --color-prettylights-syntax-brackethighlighter-unmatched: #f85149;
-  --color-prettylights-syntax-invalid-illegal-text: #f0f6fc;
-  --color-prettylights-syntax-invalid-illegal-bg: #8e1519;
-  --color-prettylights-syntax-carriage-return-text: #f0f6fc;
-  --color-prettylights-syntax-carriage-return-bg: #b62324;
-  --color-prettylights-syntax-string-regexp: #7ee787;
-  --color-prettylights-syntax-markup-list: #f2cc60;
-  --color-prettylights-syntax-markup-heading: #1f6feb;
-  --color-prettylights-syntax-markup-italic: #c9d1d9;
-  --color-prettylights-syntax-markup-bold: #c9d1d9;
-  --color-prettylights-syntax-markup-deleted-text: #ffdcd7;
-  --color-prettylights-syntax-markup-deleted-bg: #67060c;
-  --color-prettylights-syntax-markup-inserted-text: #aff5b4;
-  --color-prettylights-syntax-markup-inserted-bg: #033a16;
-  --color-prettylights-syntax-markup-changed-text: #ffdfb6;
-  --color-prettylights-syntax-markup-changed-bg: #5a1e02;
-  --color-prettylights-syntax-markup-ignored-text: #c9d1d9;
-  --color-prettylights-syntax-markup-ignored-bg: #1158c7;
-  --color-prettylights-syntax-meta-diff-range: #d2a8ff;
-  --color-prettylights-syntax-brackethighlighter-angle: #8b949e;
-  --color-prettylights-syntax-sublimelinter-gutter-mark: #484f58;
-  --color-prettylights-syntax-constant-other-reference-link: #a5d6ff;
-  --color-btn-text: #d4d4d4; /* --darkgray */
-  --color-btn-bg: #161618; /* --light */
-  --color-btn-border: rgb(240, 246, 252 / 10%); /* --dark */
+  --neu-background: #1e1e2e;
+
+  --neu-dark: #12121c;
+  --neu-light: #2a2a40;
+
+  --color-prettylights-syntax-comment: #9399b2;
+  --color-prettylights-syntax-constant: #89b4fa;
+  --color-prettylights-syntax-constant-other-reference-link: #89b4fa;
+  --color-prettylights-syntax-entity: #89b4fa;
+  --color-prettylights-syntax-storage-modifier-import: #fab387;
+  --color-prettylights-syntax-entity-tag: #89b4fa;
+  --color-prettylights-syntax-keyword: #cba6f7;
+  --color-prettylights-syntax-string: #a6e3a1;
+  --color-prettylights-syntax-variable: #fab387;
+  --color-prettylights-syntax-invalid-illegal-text: #f38ba8;
+  --color-prettylights-syntax-invalid-illegal-bg: rgba(243, 139, 168, 0.15);
+  --color-prettylights-syntax-markup-heading: #f38ba8;
+  --color-prettylights-syntax-markup-italic: #f9e2af;
+  --color-prettylights-syntax-markup-bold: #f9e2af;
+  --color-prettylights-syntax-markup-deleted-text: #cdd6f4;
+  --color-prettylights-syntax-markup-deleted-bg: rgba(243, 139, 168, 0.4);
+  --color-prettylights-syntax-markup-inserted-text: #cdd6f4;
+  --color-prettylights-syntax-markup-inserted-bg: rgba(166, 227, 161, 0.4);
+  --color-prettylights-syntax-markup-changed-text: #cdd6f4;
+  --color-prettylights-syntax-markup-changed-bg: rgba(249, 226, 175, 0.4);
+  --color-prettylights-syntax-markup-ignored-text: #cdd6f4;
+  --color-btn-text: #cba6f7;
+  --color-btn-bg: #313244;
+  --color-btn-border: #45475a;
+  --color-btn-hover-bg: #45475a;
+  --color-btn-hover-border: #585b70;
+  --color-btn-active-bg: #585b70;
+  --color-btn-selected-bg: #585b70;
+  --color-btn-counter-bg: #585b70;
+  --color-btn-outline-text: #cba6f7;
   --color-btn-shadow: 0 0 transparent;
   --color-btn-inset-shadow: 0 0 transparent;
-  --color-btn-hover-bg: #30363d;
-  --color-btn-hover-border: #8b949e;
-  --color-btn-active-bg: hsl(212deg 12% 18% / 100%);
-  --color-btn-active-border: #6e7681;
-  --color-btn-selected-bg: #161b22;
-  --color-btn-primary-text: #fff;
-  --color-btn-primary-bg: #84a59d; /* --tertiary */
-  --color-btn-primary-border: rgb(240, 246, 252 / 10%); /* --dark */
+  --color-btn-primary-text: #1e1e2e;
+  --color-btn-primary-bg: #a6e3a1;
+  --color-btn-primary-border: transparent;
   --color-btn-primary-shadow: 0 0 transparent;
   --color-btn-primary-inset-shadow: 0 0 transparent;
-  --color-btn-primary-hover-bg: #7b97aa; /* --secondary */
-  --color-btn-primary-hover-border: rgb(240, 246, 252 / 10%); /* --dark */
-  --color-btn-primary-selected-bg: #7b97aa; /* --secondary */
+  --color-btn-primary-hover-bg: #cbefc8;
+  --color-btn-primary-hover-border: #cbefc8;
+  --color-btn-primary-selected-bg: #cbefc8;
   --color-btn-primary-selected-shadow: 0 0 transparent;
-  --color-btn-primary-disabled-text: rgba(33, 32, 32, 0.5);
-  --color-btn-primary-disabled-bg: rgb(35 134 54 / 60%);
-  --color-btn-primary-disabled-border: rgb(240 246 252 / 10%);
-  --color-action-list-item-default-hover-bg: rgb(177 186 196 / 12%);
-  --color-segmented-control-bg: rgb(110 118 129 / 10%);
-  --color-segmented-control-button-bg: #0d1117;
-  --color-segmented-control-button-selected-border: #6e7681;
-  --color-fg-default: #ebebec; /* --dark */
-  --color-fg-muted: #d4d4d4; /* --darkgray */
-  --color-fg-subtle: #d4d4d4; /* --darkgray */
-  --color-canvas-default: #0d1117;
-  --color-canvas-overlay: #161b22;
-  --color-canvas-inset: #010409;
-  --color-canvas-subtle: #161b22;
-  --color-border-default: #30363d;
-  --color-border-muted: #21262d;
-  --color-neutral-muted: rgb(110 118 129 / 40%);
-  --color-accent-fg: #2f81f7;
-  --color-accent-emphasis: #1f6feb;
-  --color-accent-muted: rgb(56 139 253 / 40%);
-  --color-accent-subtle: rgb(56 139 253 / 10%);
-  --color-success-fg: #3fb950;
-  --color-attention-fg: #d29922;
-  --color-attention-muted: rgb(187 128 9 / 40%);
-  --color-attention-subtle: rgb(187 128 9 / 15%);
-  --color-danger-fg: #f85149;
-  --color-danger-muted: rgb(248 81 73 / 40%);
-  --color-danger-subtle: rgb(248 81 73 / 10%);
+  --color-btn-primary-disabled-text: #11111b;
+  --color-btn-primary-disabled-bg: rgba(166, 227, 161, 0.4);
+  --color-btn-primary-disabled-border: transparent;
+  --color-action-list-item-default-hover-bg: #45475a;
+  --color-segmented-control-bg: #585b70;
+  --color-segmented-control-button-bg: #1e1e2e;
+  --color-segmented-control-button-selected-border: #6c7086;
+  --color-fg-default: #cdd6f4;
+  --color-fg-muted: #bac2de;
+  --color-fg-subtle: #bac2de;
+  --color-canvas-default: #1e1e2e;
+  --color-canvas-overlay: #313244;
+  --color-canvas-inset: #11111b;
+  --color-canvas-subtle: #181825;
+  --color-border-default: #45475a;
+  --color-border-muted: #313244;
+  --color-neutral-muted: rgba(108, 112, 134, 0.2);
+  --color-accent-fg: #cba6f7;
+  --color-accent-emphasis: #cba6f7;
+  --color-accent-muted: rgba(203, 166, 247, 0.4);
+  --color-accent-subtle: rgba(203, 166, 247, 0.15);
+  --color-success-fg: #a6e3a1;
+  --color-attention-fg: #fab387;
+  --color-attention-muted: #cba6f7;
+  --color-attention-subtle: rgba(203, 166, 247, 0.15);
+  --color-danger-fg: #f38ba8;
+  --color-danger-muted: rgba(243, 139, 168, 0.4);
+  --color-danger-subtle: rgba(243, 139, 168, 0.2);
   --color-primer-shadow-inset: 0 0 transparent;
-  --color-scale-gray-7: #21262d;
-  --color-scale-blue-8: #0c2d6b;
-
-  /*! Extensions from @primer/css/alerts/flash.scss */
+  --color-scale-gray-7: #45475a;
+  --color-scale-blue-8: #5895f8;
   --color-social-reaction-bg-hover: var(--color-scale-gray-7);
   --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-8);
 }
-
-main .pagination-loader-container {
-  background-image: url("https://github.com/images/modules/pulls/progressive-disclosure-line-dark.svg");
+main .gsc-comment-box-textarea::placeholder {
+  color: #a6adc8;
 }
-
 main .gsc-loading-image {
-  background-image: url("https://github.githubassets.com/images/mona-loading-dark.gif");
+  background-image: url("https://1nteresting.name/favicon.ico");
 }

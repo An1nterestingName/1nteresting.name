@@ -7,6 +7,8 @@ tags:
   - Update
 ---
 
+This Blog Post has a corresponding [Release](/Projects/1nteresting-name/History-of-Sitev3#v3.3.0).
+
 Back in 2025, I created what is now known as Sitev2, the version of my site that used [Quartz](https://quartz.jzhao.xyz) instead of Sitev1, which used [Jekyll](https://jekyllrb.com). Now, I've just released Sitev3, which is still based on Quartz, but goes from major version 4 to major version 5. Additionally, many components have been remade from the ground up using a refreshed visual style. That and a ton more changes have already landed in this update.
 
 # Refreshed visual style
@@ -120,6 +122,9 @@ Open Graph Images, more commonly referred to as OG Images or just Embeds, are th
 The initial release of Sitev3 is missing a few features I have planned for the site in the future, such as a High Contrast Mode, additional mobile tweaks, and more. While I would like to release those at some point, this release is not the time for that. More details on when they will be implemented will be shared in the future.
 
 Additionally, the initial release of this update will lack comments. This is due to a breaking change introduced in Quartz 5 that requires manual comment migration. Shortly after the release of v3.0.0, I will release an additional update that re-enables comments. It may also fix a few other bugs if I catch those while testing comments.
+
+> [!info] Comments have been enabled.
+> With the minor update v3.1.0, comments are once again enabled!
 
 One component has also been omitted. The AI disclosure component. While this may be a controversial move, I have decided to not implement the component in this release. This is due to the fact that it is a static message, always displaying the same text, which is positioned inconveniently and presents issues on mobile. If I ever use AI on this site, I will find a way to correctly disclose it, but at the moment there are no pages on this site that make use of Generative AI, and I plan on keeping it that way. My [Stance on Generative AI](/Stance-on-Generative-AI) is not going anywhere, and neither are statements about AI on other platforms.
 

@@ -9,7 +9,29 @@ Sitev3 is the successor to [Sitev2](/Projects/1nteresting-name/History-of-Sitev1
 
 Below is the version history ("changelog") for Sitev3.
 
-# v3.0.0 (Latest)
+# v3.1.0 (Latest)
+*Released on 2026-12-20*
+This release is a follow-up to v3.0.0, bringing comments back after they were disabled.
+## General
+- Comments have been enabled.
+  - Comments are powered by [giscus](https://giscus.app) and require a GitHub account.
+  - Comments from Sitev2 have been migrated to Sitev3.
+
+## Visual Changes
+- The appearance of Comments has been adjusted.
+  - Comments now respect Sitev3 styling of neumorphic elements.
+    - Aside from this, comments are unchanged from Sitev2.
+
+## Page Adjustments
+- Some adjustments have been made to various [Projects](/Projects/index).
+  - [1nteresting.name](/Projects/1nteresting-name/index):
+    - Comments are now enabled in the root of the Project.
+      - Comments are disabled on sub-pages.
+
+## Bug Fixes
+- Sitev3 now correctly emits a comment theme.
+
+# v3.0.0
 *Released on 2026-12-20*
 This release has a corresponding [Blog Post](/Blog/Sitev3-is-here).
 ## General
@@ -54,7 +76,7 @@ This release has a corresponding [Blog Post](/Blog/Sitev3-is-here).
   - Additional information has been added.
   - Adjusted information to correct issues.
 - Some adjustments have been made to various [Projects](/Projects/index).
-  - [1nteresting.name](/Projects/1nteresting-name/index)
+  - [1nteresting.name](/Projects/1nteresting-name/index):
     - This Project now uses multiple pages.
     - Credits have been moved to its own page, [Credits and License Information](/Projects/1nteresting-name/Credits-and-License-Information) and combined with License Information.
     - Information on Contributing has been added on its own page, [Contributing](/Projects/1nteresting-name/Contributing).

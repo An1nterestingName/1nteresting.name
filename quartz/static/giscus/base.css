@@ -6,7 +6,10 @@ main {
   .gsc-reactions,
   .BtnGroup-item,
   .gsc-comment-box,
+  button.rounded-t.border-b-0,
   button.rounded-t.border-b-0.border-transparent,
+  .gsc-comment-box-md-toolbar,
+  .gsc-comment-box-write,
   .gsc-comment-box-markdown-hint,
   .btn,
   .gsc-comment,
@@ -17,11 +20,10 @@ main {
   }
 
   .BtnGroup-item.BtnGroup-item--selected,
-  button.rounded-t.border-b-0,
+  .BtnGroup-item.BtnGroup-item--selected:hover,
   button.rounded-t.border-b-0.color-border-primary,
-  .gsc-comment-box-md-toolbar,
+  button.rounded-t.border-b-0.color-border-primary:hover,
   .gsc-comment-box-preview,
-  .gsc-comment-box-write,
   .gsc-comment-author,
   .gsc-comment-content,
   .gsc-replies {

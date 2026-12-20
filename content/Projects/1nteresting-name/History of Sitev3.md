@@ -9,7 +9,7 @@ Sitev3 is the successor to [Sitev2](/Projects/1nteresting-name/History-of-Sitev1
 
 Below is the version history ("changelog") for Sitev3.
 
-# v3.0.0
+# v3.0.0 (Latest)
 *Released on 2026-12-20*
 This release has a corresponding [Blog Post](/Blog/Sitev3-is-here).
 ## General

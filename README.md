@@ -1,8 +1,8 @@
 # Sitev3
-The work-in-progress v3.0.0 for [1nteresting.name](https://1nteresting.name). Based on [Quartz 5](https://quartz.jzhao.xyz).
+The source code for [1nteresting.name](https://1nteresting.name). Based on [Quartz 5](https://quartz.jzhao.xyz).
 
 > [!NOTE]
-> Comments will be disabled until this site is deployed to the primary domain. This is to prevent duplicate Discussions that are created due to the path of pages changing in Quartz 5. Comments will be enabled again after Discussions are migrated to this new scheme.
+> Comments are currently disabled. This is to prevent duplicate Discussions that are created due to the path of pages changing in Quartz 5. Comments will be enabled again after Discussions are migrated to this new scheme.
 
 # Running Locally
 This can be ran locally, whether for development purposes or if the website ever shuts down.

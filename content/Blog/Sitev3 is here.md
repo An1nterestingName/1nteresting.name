@@ -7,7 +7,7 @@ tags:
   - Update
 ---
 
-This Blog Post has a corresponding [Release](/Projects/1nteresting-name/History-of-Sitev3#v3.3.0).
+This Blog Post has a corresponding [Release](/Projects/1nteresting-name/History-of-Sitev3#v3.1.0).
 
 Back in 2025, I created what is now known as Sitev2, the version of my site that used [Quartz](https://quartz.jzhao.xyz) instead of Sitev1, which used [Jekyll](https://jekyllrb.com). Now, I've just released Sitev3, which is still based on Quartz, but goes from major version 4 to major version 5. Additionally, many components have been remade from the ground up using a refreshed visual style. That and a ton more changes have already landed in this update.
 

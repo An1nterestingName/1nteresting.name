@@ -45,7 +45,7 @@ export default ((opts?: FooterOptions) => {
         </ul>
         <div class="flex-row footer-textbox">
           <p>© An1nterestingName 2024-2026</p>
-          <p>Running Site v3.0.0</p>
+          <p>Running Site v3.1.0</p>
           <p>
             Built with <a href="https://quartz.jzhao.xyz/">Quartz v{version}</a> (© jackyzha0 {year}
             )

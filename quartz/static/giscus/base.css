@@ -4,32 +4,26 @@ main {
   font-family: Inter;
 
   .gsc-reactions,
-  .BtnGroup-item.BtnGroup-item--selected,
-  .BtnGroup-item:hover,
-  button.rounded-t.border-b-0:hover,
+  .BtnGroup-item,
   .gsc-comment-box,
-  .gsc-comment-box-md-toolbar:hover,
-  button.rounded-t.border-b-0.color-border-primary,
-  .gsc-comment-box-markdown-hint:hover,
-  .btn-primary:hover,
-  .btn.rounded-md:hover,
-  .gsc-comment {
+  button.rounded-t.border-b-0.border-transparent,
+  .gsc-comment-box-markdown-hint,
+  .btn,
+  .gsc-comment,
+  .gsc-reply-box .form-control {
     box-shadow:
       2px 2px 3px var(--neu-dark),
       -2px -2px 3px var(--neu-light);
   }
 
-  .BtnGroup-item,
+  .BtnGroup-item.BtnGroup-item--selected,
   button.rounded-t.border-b-0,
+  button.rounded-t.border-b-0.color-border-primary,
   .gsc-comment-box-md-toolbar,
-  button.rounded-t.border-b-0.border-transparent,
   .gsc-comment-box-preview,
   .gsc-comment-box-write,
-  .gsc-comment-box-markdown-hint,
-  .btn,
   .gsc-comment-author,
   .gsc-comment-content,
-  .gsc-reply-box .form-control,
   .gsc-replies {
     box-shadow:
       2px 2px 3px var(--neu-light),
